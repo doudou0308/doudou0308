@@ -31,9 +31,9 @@ An AI-assisted question bank and online examination system with DeepSeek questio
 
 ### ⌨️ [MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)
 
-Pick a problem, write a solution in Java or C, and run it against test cases. The editor, judge, and submission history all run locally.
+Pick a problem, write a solution in Java, C, or C++, and run it against test cases. The editor, judge, and submission history all run locally.
 
-`Vue 3` · `Spring Boot` · [Getting started ↗](https://github.com/doudou0308/MultiLang-OJ-LLM/blob/main/docs/getting-started.md)
+`Spring Boot` · `MySQL` · [Getting started ↗](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)
 
 ### 🧰 [Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)
 
