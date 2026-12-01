@@ -39,6 +39,8 @@ Pick a problem, write a solution in Java, C, or C++, and run it against test cas
 
 A Docker workspace that keeps Ghidra, its MCP bridge, and the rest of the analysis tools together.
 
+[Latest release and source downloads ↗](https://github.com/doudou0308/agent-docker-tools/releases/latest)
+
 ### 🔎 Browser tools
 
 - 🌐 **[CORS Hunter](https://github.com/doudou0308/CORS-Hunter)** checks cross-origin headers in Burp Suite and exports a page for checking what the browser can read.
