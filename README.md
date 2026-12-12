@@ -3,9 +3,11 @@
   <img src="./assets/code-tide.svg" width="100%" alt="Welcome to my GitHub profile. Code symbols settle into letters as two sharks glide past a typing cat." />
 </picture>
 
-### 👋 Hey, I’m Asympt.
+### 👋 Hey, I’m Asympt. <img src="./assets/blob-sunglasses.gif" width="32" height="32" alt="Smiling face wearing sunglasses" />
 
-<img src="./assets/blob-sunglasses.gif" width="32" height="32" alt="Smiling face wearing sunglasses" />
+I’m a cybersecurity undergraduate building tools for binary analysis. I’m also interested in embedded systems and drone security.
+
+网络空间安全专业本科生，正在开发二进制分析工具，关注嵌入式系统与无人机安全。
 
 <p align="center">
   <a href="https://blog.csdn.net/2404_88612611"><img src="./assets/csdn.png" width="32" height="32" alt="CSDN" /></a>
@@ -16,12 +18,24 @@
   &emsp;
   <a href="https://www.zhihu.com/people/93-19-10-97"><img src="./assets/zhihu.png" width="32" height="32" alt="知乎 (Zhihu)" /></a>
   <br />
-  <em>I write about security and the tools I build.</em>
+  <a href="https://doudou0308.github.io/">Personal blog · 个人博客</a>
 </p>
 
-[Personal blog · 个人博客](https://doudou0308.github.io/)
-
 ## ⚓ Selected projects
+
+### 🧰 [Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)
+
+A local workspace for inspecting ELF files with Linux tools and Ghidra. The Python utilities compare file inventories and verify ZIP archives with SHA-256.
+
+在本地查看 ELF 文件的架构和字节序，对比两个版本的文件清单，离线传输时用 SHA-256 校验压缩包。
+
+`Python` · `Docker` · `Ghidra` · `MCP` · [Offline sample transfer ↗](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [Releases and source downloads ↗](https://github.com/doudou0308/agent-docker-tools/releases/latest)
+
+### ⌨️ [MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)
+
+Pick a problem, write a solution in Java, C, or C++, and run it against test cases. The editor, judge, and submission history all run locally.
+
+`Spring Boot` · `MySQL` · [Getting started ↗](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)
 
 ### 🧠 [ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)
 
@@ -30,18 +44,6 @@ A question bank and online exam system with DeepSeek-assisted question writing, 
 面向 Java 课程设计的在线考试系统，支持题库管理、智能组卷、错题复习和学习周报。
 
 `Vue 3` · `Spring Boot` · `MySQL` · `DeepSeek` · [Overview & screenshots ↗](https://github.com/doudou0308/ExamMind_Studio#readme) · [Course design guide ↗](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/course-design.md)
-
-### ⌨️ [MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)
-
-Pick a problem, write a solution in Java, C, or C++, and run it against test cases. The editor, judge, and submission history all run locally.
-
-`Spring Boot` · `MySQL` · [Getting started ↗](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)
-
-### 🧰 [Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)
-
-A Docker workspace for inspecting local samples with Linux tools and Ghidra. The Python utilities can compare file inventories and transfer sample directories as verified ZIP archives.
-
-[Offline sample transfer ↗](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [Releases and source downloads ↗](https://github.com/doudou0308/agent-docker-tools/releases/latest)
 
 ### 🛒 [Campus Second-Hand Marketplace](https://github.com/doudou0308/campus-second-hand)
 
