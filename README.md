@@ -19,13 +19,15 @@
   <em>I write about security and the tools I build.</em>
 </p>
 
+[Personal blog · 个人博客](https://doudou0308.github.io/)
+
 ## ⚓ Selected projects
 
 ### 🧠 [ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)
 
-An AI-assisted question bank and online examination system with DeepSeek question generation, genetic algorithm based paper assembly, and wrong-answer analysis.
+A question bank and online exam system with DeepSeek-assisted question writing, automatic paper assembly, and a student review dashboard.
 
-面向 Java 课程设计的题库与考试系统，支持在线考试、智能组卷、错题分析与学习周报。
+面向 Java 课程设计的在线考试系统，支持题库管理、智能组卷、错题复习和学习周报。
 
 `Vue 3` · `Spring Boot` · `MySQL` · `DeepSeek` · [Overview & screenshots ↗](https://github.com/doudou0308/ExamMind_Studio#readme) · [Course design guide ↗](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/course-design.md)
 
@@ -37,9 +39,13 @@ Pick a problem, write a solution in Java, C, or C++, and run it against test cas
 
 ### 🧰 [Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)
 
-A Docker workspace that keeps Ghidra, its MCP bridge, and the rest of the analysis tools together.
+A Docker workspace for inspecting local samples with Linux tools and Ghidra. The Python utilities can compare file inventories and transfer sample directories as verified ZIP archives.
 
-[Latest release and source downloads ↗](https://github.com/doudou0308/agent-docker-tools/releases/latest)
+[Offline sample transfer ↗](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [Releases and source downloads ↗](https://github.com/doudou0308/agent-docker-tools/releases/latest)
+
+### 🛒 [Campus Second-Hand Marketplace](https://github.com/doudou0308/campus-second-hand)
+
+Publish, edit, and take down listings in a static browser demo. Listings are stored in the current browser and can be moved with a JSON backup. [Try the local publishing flow ↗](https://github.com/doudou0308/campus-second-hand#验证本地发布)
 
 ### 🔎 Browser tools
 
@@ -51,13 +57,14 @@ A Docker workspace that keeps Ghidra, its MCP bridge, and the rest of the analys
 
 - 📚 [CTF Wiki](https://github.com/doudou0308/ctf-wiki) — Linked notes browsable by topic in Obsidian.
 - 🗺️ [Rally Navigator Chinese Localization](https://github.com/doudou0308/Rally-Navigator-translate-CN) — Simplified Chinese translations with install and restore scripts.
-- 🛒 [Campus Second-Hand Marketplace](https://github.com/doudou0308/campus-second-hand) — A marketplace frontend with category browsing and form validation.
 
 </details>
 
 ## Recent updates
 
-- Updated the MultiLang OJ quick-start link and added the Agent Docker Tools release and source download link. [PR #1](https://github.com/doudou0308/doudou0308/pull/1) · [PR #2](https://github.com/doudou0308/doudou0308/pull/2)
+- **ExamMind Studio** shows a message when an Excel score download fails and lets admins retry from the exam list. [Export update](https://github.com/doudou0308/ExamMind_Studio/pull/11)
+- **Personal blog** supports keyboard navigation through article search results. [Search update](https://github.com/doudou0308/doudou0308.github.io/pull/1)
+- **Rally Navigator localization** reads UTF-8 language files with a BOM and checks translation statistics. [Localization update](https://github.com/doudou0308/Rally-Navigator-translate-CN/pull/8)
 
 ## GitHub activity
 
