@@ -7,7 +7,6 @@
 
 I’m a cybersecurity undergraduate building tools for binary analysis. I’m also interested in embedded systems and drone security.
 
-网络空间安全专业本科生，正在开发二进制分析工具，关注嵌入式系统与无人机安全。
 
 <p align="center">
   <a href="https://blog.csdn.net/2404_88612611"><img src="./assets/csdn.png" width="32" height="32" alt="CSDN" /></a>
