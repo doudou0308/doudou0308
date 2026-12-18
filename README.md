@@ -3,7 +3,7 @@
   <img src="./assets/code-tide.svg" width="100%" alt="Welcome to my GitHub profile. Code symbols settle into letters as two sharks glide past a typing cat." />
 </picture>
 
-# Asympt
+# 👋 Asympt <img src="./assets/blob-sunglasses.gif" width="32" height="32" alt="Smiling face wearing sunglasses" />
 
 I’m a cybersecurity undergraduate building tools for reproducible binary analysis. My interests also include embedded systems and drone security.
 
