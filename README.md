@@ -31,18 +31,18 @@ I’m a cybersecurity undergraduate building tools for reproducible binary analy
 
 **[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)**　　　 &ensp;代码评测与耗时分析　　 `Java 17`&nbsp;`C / C++`&nbsp;`MySQL` 　　&ensp;[Local&nbsp;setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)&nbsp;·&nbsp;[Runtime](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
 
-<details>
-<summary><strong>More projects &amp; links</strong>　其他作品与项目资料</summary>
-
-#### Project notes
-
-- [离线样本交付](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [ExamMind 实现细节](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/course-design.md)
-
 #### Other work
 
 - [Campus Second-Hand Marketplace](https://github.com/doudou0308/campus-second-hand) · [JSON backup and restore](https://github.com/doudou0308/campus-second-hand#验证本地发布)
 - [CORS Hunter](https://github.com/doudou0308/CORS-Hunter) · [JSONP Hunter](https://github.com/doudou0308/Jsonp_Hunter) (adapted from [kapytein/jsonp](https://github.com/kapytein/jsonp))
 - [CTF Wiki](https://github.com/doudou0308/ctf-wiki) · [Rally Navigator 中文本地化](https://github.com/doudou0308/Rally-Navigator-translate-CN)
+
+<details>
+<summary><strong>Project notes &amp; updates</strong>　项目资料与更新</summary>
+
+#### Project notes
+
+- [离线样本交付](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [ExamMind 实现细节](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/course-design.md)
 
 #### Selected changes
 
