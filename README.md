@@ -21,26 +21,15 @@ I’m a cybersecurity undergraduate building tools for reproducible binary analy
   <a href="https://doudou0308.github.io/">Personal blog · 个人博客</a>
 </p>
 
+<img src="./assets/midnight-nap.svg" width="100%" alt="午夜书桌上，橘猫趴在显示器与暖灯之间打盹，随着呼吸轻轻起伏。" />
+
 ## Selected projects
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="middle">
-      <img src="./assets/midnight-desk.svg" width="232" alt="Pixel art: a cat asleep beside a computer in a rainy midnight workspace." />
-    </td>
-    <td valign="middle">
-      <p><strong><a href="https://github.com/doudou0308/agent-docker-tools">Agent Docker Tools</a></strong><br />
-      二进制分析与离线样本比对<br />
-      <sub>Python · Docker · Ghidra</sub></p>
-      <p><strong><a href="https://github.com/doudou0308/ExamMind_Studio">ExamMind Studio</a></strong><br />
-      遗传算法智能组卷<br />
-      <sub>Vue · Spring Boot · MySQL</sub></p>
-      <p><strong><a href="https://github.com/doudou0308/MultiLang-OJ-LLM">MultiLang OJ</a></strong><br />
-      本地判题与用例耗时分析<br />
-      <sub>Java · C · C++</sub></p>
-    </td>
-  </tr>
-</table>
+[Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools) — 离线二进制分析
+
+[ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio) — 遗传算法组卷
+
+[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM) — 多语言本地评测
 
 <details>
 <summary><strong>More projects &amp; links</strong>　其他作品与项目资料</summary>
