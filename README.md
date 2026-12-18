@@ -23,42 +23,28 @@ I’m a cybersecurity undergraduate building tools for reproducible binary analy
 
 ## Selected projects
 
-### [Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)
+<a href="https://github.com/doudou0308/agent-docker-tools"><img src="./assets/harbor.svg" width="100%" alt="Agent Docker Tools — Offline binary analysis and sample comparison with Python, Docker and Ghidra" /></a>
 
-A Docker-based toolkit for offline binary analysis, with a common MCP interface for Linux utilities and Ghidra.
+<a href="https://github.com/doudou0308/ExamMind_Studio"><img src="./assets/summit.svg" width="100%" alt="ExamMind Studio — A genetic algorithm balances exam difficulty and topic coverage. Vue, Spring Boot and MySQL" /></a>
 
-容器以只读方式挂载样本。Python 工具提取 ELF 元数据，并通过 SHA-256 清单比对两批样本中新增、移除和变更的文件。
-
-[Offline workflow](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [Windows setup](https://github.com/doudou0308/agent-docker-tools/tree/master/windows-qwen4) · [Releases](https://github.com/doudou0308/agent-docker-tools/releases/latest)
-
-### [ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)
-
-An assessment platform built with Vue 3 and Spring Boot. A genetic algorithm assembles exams from a question bank based on target difficulty and topic coverage.
-
-DeepSeek 生成的候选题经人工审核后入库。遗传算法根据整卷的平均难度和考点覆盖情况筛选试题组合。考试结束后，管理员可以查看每道题的区分度。
-
-[System design](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md) · [Screenshots](https://github.com/doudou0308/ExamMind_Studio#readme) · [Implementation notes](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/course-design.md)
-
-### [MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)
-
-A local programming judge for Java, C, and C++. Each submission pairs a snapshot of the source code with per-test verdicts and execution times.
-
-每道题可单独设置运行限制和输出比对规则。回看历史提交时，可以对照当时的代码，定位哪些用例超时或输出不符。
-
-[Setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8) · [Execution model](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
+<a href="https://github.com/doudou0308/MultiLang-OJ-LLM"><img src="./assets/midnight.svg" width="100%" alt="MultiLang OJ — Local judging and per-test execution times for Java, C and C++" /></a>
 
 <details>
-<summary>More projects</summary>
+<summary><strong>More projects &amp; links</strong>　其他作品与项目资料</summary>
 
-- [Campus Second-Hand Marketplace](https://github.com/doudou0308/campus-second-hand) — A browser-based marketplace prototype with local storage and [JSON backup and restore](https://github.com/doudou0308/campus-second-hand#验证本地发布).
-- [CORS Hunter](https://github.com/doudou0308/CORS-Hunter) and [JSONP Hunter](https://github.com/doudou0308/Jsonp_Hunter) — Browser security tools. JSONP Hunter is adapted from [kapytein/jsonp](https://github.com/kapytein/jsonp).
-- [CTF Wiki](https://github.com/doudou0308/ctf-wiki) — Linked technical notes organized for Obsidian.
-- [Rally Navigator](https://github.com/doudou0308/Rally-Navigator-translate-CN) — Simplified Chinese localization with installation and rollback scripts.
+#### Project links
 
-</details>
+- **Agent Docker Tools**　[Offline workflow](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [Windows setup](https://github.com/doudou0308/agent-docker-tools/tree/master/windows-qwen4) · [Releases](https://github.com/doudou0308/agent-docker-tools/releases/latest)
+- **ExamMind Studio**　[System design](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md) · [Screenshots](https://github.com/doudou0308/ExamMind_Studio#readme) · [Implementation notes](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/course-design.md)
+- **MultiLang OJ**　[Setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8) · [Execution model](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
 
-<details>
-<summary>Selected changes</summary>
+#### Other work
+
+- [Campus Second-Hand Marketplace](https://github.com/doudou0308/campus-second-hand) · [JSON backup and restore](https://github.com/doudou0308/campus-second-hand#验证本地发布)
+- [CORS Hunter](https://github.com/doudou0308/CORS-Hunter) · [JSONP Hunter](https://github.com/doudou0308/Jsonp_Hunter) (adapted from [kapytein/jsonp](https://github.com/kapytein/jsonp))
+- [CTF Wiki](https://github.com/doudou0308/ctf-wiki) · [Rally Navigator 中文本地化](https://github.com/doudou0308/Rally-Navigator-translate-CN)
+
+#### Selected changes
 
 - [Keyboard navigation for blog search results](https://github.com/doudou0308/doudou0308.github.io/pull/1)
 - [Error handling and retries for exam score exports](https://github.com/doudou0308/ExamMind_Studio/pull/11)
