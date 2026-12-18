@@ -3,10 +3,11 @@
   <img src="./assets/code-tide.svg" width="100%" alt="Welcome to my GitHub profile. Code symbols settle into letters as two sharks glide past a typing cat." />
 </picture>
 
-### 👋 Hey, I’m Asympt. <img src="./assets/blob-sunglasses.gif" width="32" height="32" alt="Smiling face wearing sunglasses" />
+# Asympt
 
-I’m a cybersecurity undergraduate building tools for binary analysis. I’m also interested in embedded systems and drone security.
+I’m a cybersecurity undergraduate building tools for reproducible binary analysis. My interests also include embedded systems and drone security.
 
+我正在开发一套离线分析工具，让接手报告的人能在另一台机器上核对原始样本、复现分析过程。
 
 <p align="center">
   <a href="https://blog.csdn.net/2404_88612611"><img src="./assets/csdn.png" width="32" height="32" alt="CSDN" /></a>
@@ -20,52 +21,50 @@ I’m a cybersecurity undergraduate building tools for binary analysis. I’m al
   <a href="https://doudou0308.github.io/">Personal blog · 个人博客</a>
 </p>
 
-## ⚓ Selected projects
+## Selected projects
 
-### 🧰 [Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)
+### [Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)
 
-A local workspace for inspecting ELF files with Linux tools and Ghidra. The Python utilities compare file inventories and verify ZIP archives with SHA-256.
+A Docker-based toolkit for offline binary analysis, with a common MCP interface for Linux utilities and Ghidra.
 
-在本地查看 ELF 文件的架构和字节序，对比两个版本的文件清单，离线传输时用 SHA-256 校验压缩包。
+容器以只读方式挂载样本。Python 工具提取 ELF 元数据，并通过 SHA-256 清单比对两批样本中新增、移除和变更的文件。
 
-`Python` · `Docker` · `Ghidra` · `MCP` · [Offline sample transfer ↗](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [Releases and source downloads ↗](https://github.com/doudou0308/agent-docker-tools/releases/latest)
+[Offline workflow](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [Windows setup](https://github.com/doudou0308/agent-docker-tools/tree/master/windows-qwen4) · [Releases](https://github.com/doudou0308/agent-docker-tools/releases/latest)
 
-### ⌨️ [MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)
+### [ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)
 
-Pick a problem, write a solution in Java, C, or C++, and run it against test cases. The editor, judge, and submission history all run locally.
+An assessment platform built with Vue 3 and Spring Boot. A genetic algorithm assembles exams from a question bank based on target difficulty and topic coverage.
 
-`Spring Boot` · `MySQL` · [Getting started ↗](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)
+DeepSeek 生成的候选题经人工审核后入库。遗传算法根据整卷的平均难度和考点覆盖情况筛选试题组合。考试结束后，管理员可以查看每道题的区分度。
 
-### 🧠 [ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)
+[System design](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md) · [Screenshots](https://github.com/doudou0308/ExamMind_Studio#readme) · [Implementation notes](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/course-design.md)
 
-A question bank and online exam system with DeepSeek-assisted question writing, automatic paper assembly, and a student review dashboard.
+### [MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)
 
-面向 Java 课程设计的在线考试系统，支持题库管理、智能组卷、错题复习和学习周报。
+A local programming judge for Java, C, and C++. Each submission pairs a snapshot of the source code with per-test verdicts and execution times.
 
-`Vue 3` · `Spring Boot` · `MySQL` · `DeepSeek` · [Overview & screenshots ↗](https://github.com/doudou0308/ExamMind_Studio#readme) · [Course design guide ↗](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/course-design.md)
+每道题可单独设置运行限制和输出比对规则。回看历史提交时，可以对照当时的代码，定位哪些用例超时或输出不符。
 
-### 🛒 [Campus Second-Hand Marketplace](https://github.com/doudou0308/campus-second-hand)
-
-Publish, edit, and take down listings in a static browser demo. Listings are stored in the current browser and can be moved with a JSON backup. [Try the local publishing flow ↗](https://github.com/doudou0308/campus-second-hand#验证本地发布)
-
-### 🔎 Browser tools
-
-- 🌐 **[CORS Hunter](https://github.com/doudou0308/CORS-Hunter)** checks cross-origin headers in Burp Suite and exports a page for checking what the browser can read.
-- 🧩 **[JSONP Hunter](https://github.com/doudou0308/Jsonp_Hunter)** checks which endpoints accept a custom callback. Adapted from [kapytein/jsonp](https://github.com/kapytein/jsonp).
+[Setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8) · [Execution model](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
 
 <details>
-<summary>📂 More projects</summary>
+<summary>More projects</summary>
 
-- 📚 [CTF Wiki](https://github.com/doudou0308/ctf-wiki) — Linked notes browsable by topic in Obsidian.
-- 🗺️ [Rally Navigator Chinese Localization](https://github.com/doudou0308/Rally-Navigator-translate-CN) — Simplified Chinese translations with install and restore scripts.
+- [Campus Second-Hand Marketplace](https://github.com/doudou0308/campus-second-hand) — A browser-based marketplace prototype with local storage and [JSON backup and restore](https://github.com/doudou0308/campus-second-hand#验证本地发布).
+- [CORS Hunter](https://github.com/doudou0308/CORS-Hunter) and [JSONP Hunter](https://github.com/doudou0308/Jsonp_Hunter) — Browser security tools. JSONP Hunter is adapted from [kapytein/jsonp](https://github.com/kapytein/jsonp).
+- [CTF Wiki](https://github.com/doudou0308/ctf-wiki) — Linked technical notes organized for Obsidian.
+- [Rally Navigator](https://github.com/doudou0308/Rally-Navigator-translate-CN) — Simplified Chinese localization with installation and rollback scripts.
 
 </details>
 
-## Recent updates
+<details>
+<summary>Selected changes</summary>
 
-- **ExamMind Studio** shows a message when an Excel score download fails and lets admins retry from the exam list. [Export update](https://github.com/doudou0308/ExamMind_Studio/pull/11)
-- **Personal blog** supports keyboard navigation through article search results. [Search update](https://github.com/doudou0308/doudou0308.github.io/pull/1)
-- **Rally Navigator localization** reads UTF-8 language files with a BOM and checks translation statistics. [Localization update](https://github.com/doudou0308/Rally-Navigator-translate-CN/pull/8)
+- [Keyboard navigation for blog search results](https://github.com/doudou0308/doudou0308.github.io/pull/1)
+- [Error handling and retries for exam score exports](https://github.com/doudou0308/ExamMind_Studio/pull/11)
+- [UTF-8 BOM handling and translation checks for Rally Navigator](https://github.com/doudou0308/Rally-Navigator-translate-CN/pull/8)
+
+</details>
 
 ## GitHub activity
 
