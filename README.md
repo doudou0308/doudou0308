@@ -25,20 +25,18 @@ I’m a cybersecurity undergraduate building tools for reproducible binary analy
 
 ## Selected projects
 
-[Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools) — 离线二进制分析
+**[Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)**　二进制分析与样本比对　 `Python`&nbsp;`Docker`&nbsp;`Ghidra` 　　　[Windows&nbsp;setup](https://github.com/doudou0308/agent-docker-tools/tree/master/windows-qwen4)&nbsp;·&nbsp;[Releases](https://github.com/doudou0308/agent-docker-tools/releases/latest)
 
-[ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio) — 遗传算法组卷
+**[ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)**　&ensp;&thinsp;自动组卷与试题分析　　 `Vue 3`&nbsp;`Spring Boot`&nbsp;`MySQL` 　&ensp;&thinsp;[Architecture](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md)&nbsp;·&nbsp;[Preview](https://github.com/doudou0308/ExamMind_Studio#readme)
 
-[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM) — 多语言本地评测
+**[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)**　　　 &ensp;代码评测与耗时分析　　 `Java 17`&nbsp;`C / C++`&nbsp;`MySQL` 　　&ensp;[Local&nbsp;setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)&nbsp;·&nbsp;[Runtime](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
 
 <details>
 <summary><strong>More projects &amp; links</strong>　其他作品与项目资料</summary>
 
-#### Project links
+#### Project notes
 
-- **Agent Docker Tools**　[Offline workflow](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [Windows setup](https://github.com/doudou0308/agent-docker-tools/tree/master/windows-qwen4) · [Releases](https://github.com/doudou0308/agent-docker-tools/releases/latest)
-- **ExamMind Studio**　[System design](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md) · [Screenshots](https://github.com/doudou0308/ExamMind_Studio#readme) · [Implementation notes](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/course-design.md)
-- **MultiLang OJ**　[Setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8) · [Execution model](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
+- [离线样本交付](https://github.com/doudou0308/agent-docker-tools#离线交付和还原样本) · [ExamMind 实现细节](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/course-design.md)
 
 #### Other work
 
