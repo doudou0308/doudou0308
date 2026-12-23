@@ -5,10 +5,6 @@
 
 # 👋 Asympt <img src="./assets/blob-sunglasses.gif" width="32" height="32" alt="Smiling face wearing sunglasses" />
 
-I’m a cybersecurity undergraduate building tools for reproducible binary analysis. My interests also include embedded systems and drone security.
-
-我正在开发一套离线分析工具，让接手报告的人能在另一台机器上核对原始样本、复现分析过程。
-
 <p align="center">
   <a href="https://blog.csdn.net/2404_88612611"><img src="./assets/csdn.png" width="32" height="32" alt="CSDN" /></a>
   &emsp;
@@ -25,11 +21,11 @@ I’m a cybersecurity undergraduate building tools for reproducible binary analy
 
 ## Selected projects
 
-**[Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)**　二进制分析与样本比对　 `Python`&nbsp;`Docker`&nbsp;`Ghidra` 　　　[Windows&nbsp;setup](https://github.com/doudou0308/agent-docker-tools/tree/master/windows-qwen4)&nbsp;·&nbsp;[Releases](https://github.com/doudou0308/agent-docker-tools/releases/latest)
+**[Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)**　二进制样本分析工具　 `Python`&nbsp;`Docker`&nbsp;`Ghidra` 　　　[Windows&nbsp;setup](https://github.com/doudou0308/agent-docker-tools/tree/master/windows-qwen4)&nbsp;·&nbsp;[Releases](https://github.com/doudou0308/agent-docker-tools/releases/latest)
 
-**[ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)**　&ensp;&thinsp;自动组卷与试题分析　　 `Vue 3`&nbsp;`Spring Boot`&nbsp;`MySQL` 　&ensp;&thinsp;[Architecture](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md)&nbsp;·&nbsp;[Preview](https://github.com/doudou0308/ExamMind_Studio#readme)
+**[ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)**　&ensp;&thinsp;组卷与试题分析demo　　 `Vue 3`&nbsp;`Spring Boot`&nbsp;`MySQL` 　&ensp;&thinsp;[Architecture](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md)&nbsp;·&nbsp;[Preview](https://github.com/doudou0308/ExamMind_Studio#readme)
 
-**[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)**　　　 &ensp;代码评测与耗时分析　　 `Java 17`&nbsp;`C / C++`&nbsp;`MySQL` 　　&ensp;[Local&nbsp;setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)&nbsp;·&nbsp;[Runtime](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
+**[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)**　　　 &ensp;代码评测demo　　 `Java 17`&nbsp;`C / C++`&nbsp;`MySQL` 　　&ensp;[Local&nbsp;setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)&nbsp;·&nbsp;[Runtime](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
 
 #### Other work
 
