@@ -5,23 +5,31 @@
 
 # 👋 Asympt <img src="./assets/blob-sunglasses.gif" width="32" height="32" alt="Smiling face wearing sunglasses" />
 
-<a href="https://doudou0308.github.io/new-year-2027.html">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/new-year-2027.svg" />
-    <source type="image/gif" srcset="https://count.live/email.gif?date=2027-01-01T00%3A00%3A00%2B08%3A00&amp;tz=Asia%2FShanghai&amp;title=Hello%2C%202027&amp;subtitle=BEIJING%20TIME%20%C2%B7%20UTC%2B08%3A00&amp;end=Happy%20New%20Year!&amp;font=cinzel&amp;fg=fff0d2&amp;bg=101628&amp;bgimg=https%3A%2F%2Fcount.live%2Fimg%2Fbackgrounds%2Fnew-year.jpg&amp;dim=57&amp;dimbg=1&amp;units=d%2Ch%2Cm%2Cs&amp;shape=banner&amp;pad=small&amp;hide=date&amp;w=900" />
-    <img src="./assets/new-year-2027.svg" width="100%" alt="Hello, 2027. Open the live countdown to midnight Beijing time." />
-  </picture>
-</a>
-
-<img src="./assets/midnight-nap.svg" width="100%" alt="午夜书桌上，橘猫趴在显示器与暖灯之间打盹，随着呼吸轻轻起伏。" />
+<p align="center">
+  <img src="./assets/pixel-lantern.svg" width="12%" alt="" />
+  &nbsp;
+  <a href="https://doudou0308.github.io/new-year-2027.html">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/new-year-2027.svg" />
+      <source type="image/gif" srcset="https://count.live/email.gif?date=2027-01-01T00%3A00%3A00%2B08%3A00&amp;tz=Asia%2FShanghai&amp;title=Hello%2C%202027&amp;subtitle=BEIJING%20%C2%B7%20UTC%2B08%3A00&amp;end=Happy%20New%20Year!&amp;font=cinzel&amp;fg=fff0d2&amp;bg=171e2a&amp;units=d%2Ch%2Cm%2Cs&amp;shape=banner&amp;pad=small&amp;hide=date&amp;w=900" />
+      <img src="./assets/new-year-2027.svg" width="52%" alt="Hello, 2027. Open the live countdown to midnight Beijing time." />
+    </picture>
+  </a>
+  &nbsp;
+  <img src="./assets/purple-dragon.svg" width="12%" alt="" />
+</p>
 
 ## Selected projects
+
+<img align="right" src="./assets/minecraft-group-and-island.svg" width="49%" alt="Minecraft group photo beside a floating pixel island" />
 
 **[Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)**　二进制样本分析工具　 `Python`&nbsp;`Docker`&nbsp;`Ghidra` 　　　[Windows&nbsp;setup](https://github.com/doudou0308/agent-docker-tools/tree/master/windows-qwen4)&nbsp;·&nbsp;[Releases](https://github.com/doudou0308/agent-docker-tools/releases/latest)
 
 **[ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)**　&ensp;&thinsp;组卷与试题分析demo　　 `Vue 3`&nbsp;`Spring Boot`&nbsp;`MySQL` 　&ensp;&thinsp;[Architecture](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md)&nbsp;·&nbsp;[Preview](https://github.com/doudou0308/ExamMind_Studio#readme)
 
 **[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)**　　　 &ensp;代码评测demo　　 `Java 17`&nbsp;`C / C++`&nbsp;`MySQL` 　　&ensp;[Local&nbsp;setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)&nbsp;·&nbsp;[Runtime](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
+
+<br clear="all" />
 
 #### Other work
 
@@ -43,6 +51,8 @@
 - [UTF-8 BOM handling and translation checks for Rally Navigator](https://github.com/doudou0308/Rally-Navigator-translate-CN/pull/8)
 
 </details>
+
+<img src="./assets/midnight-nap.svg" width="100%" alt="午夜书桌上，橘猫趴在显示器与暖灯之间打盹，随着呼吸轻轻起伏。" />
 
 ## GitHub activity
 

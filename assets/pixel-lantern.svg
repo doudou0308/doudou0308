@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="112" viewBox="0 0 144 112">
+<title>Pixel lantern on a mossy stone platform</title>
+<g transform="scale(2)"><defs><radialGradient id="glow-0" gradientUnits="userSpaceOnUse" cx="35" cy="25" fr="1" r="19"><stop offset="0" stop-color="#dca453" stop-opacity="0.34901960784313724"/><stop offset="1" stop-color="black" stop-opacity="0"/></radialGradient></defs>
+<rect x="16" y="6" width="38" height="38" fill="url(#glow-0)"/>
+<polygon points="35,34 53,41 35,48 17,41" fill="#627360"/>
+<polygon points="17,41 35,48 35,52 17,45" fill="#3c504a"/>
+<polygon points="35,48 53,41 53,45 35,52" fill="#34434a"/>
+<polygon points="35,33 48,38 35,43 22,38" fill="#758667"/>
+<polygon points="22,38 35,43 35,47 22,42" fill="#526d53"/>
+<polygon points="35,43 48,38 48,42 35,47" fill="#435b52"/>
+<polygon points="35,28 43,32 35,36 27,32" fill="#806d59"/>
+<polygon points="27,32 35,36 35,40 27,36" fill="#5e5149"/>
+<polygon points="35,36 43,32 43,36 35,40" fill="#493e39"/>
+<polygon points="35,19 41,22 35,25 29,22" fill="#f8d28a"/>
+<polygon points="29,22 35,25 35,35 29,32" fill="#e5a75e"/>
+<polygon points="35,25 41,22 41,32 35,35" fill="#9d633f"/>
+<polygon points="35,15 43,19 35,23 27,19" fill="#ad8a60"/>
+<polygon points="27,19 35,23 35,26 27,22" fill="#715843"/>
+<polygon points="35,23 43,19 43,22 35,26" fill="#594337"/>
+<polygon points="35,12 38,14 35,16 32,14" fill="#c7a36e"/>
+<polygon points="32,14 35,16 35,19 32,17" fill="#896745"/>
+<polygon points="35,16 38,14 38,17 35,19" fill="#674b37"/>
+<polygon points="48,34 51,36 48,38 45,36" fill="#9fdbc2"/>
+<polygon points="45,36 48,38 48,44 45,42" fill="#66ac98"/>
+<polygon points="48,38 51,36 51,42 48,44" fill="#4d7c7a"/>
+<polygon points="52,38 54,39 52,40 50,39" fill="#b6e3ce"/>
+<polygon points="50,39 52,40 52,43 50,42" fill="#6da692"/>
+<polygon points="52,40 54,39 54,42 52,43" fill="#496c6c"/>
+<rect x="32" y="25" width="2" height="4" fill="#fff0ad"/>
+<rect x="20" y="18" width="2" height="2" fill="#eab9789c"/>
+<rect x="50" y="16" width="1" height="1" fill="#eab9789c"/>
+<rect x="57" y="31" width="1" height="1" fill="#90bda889"/></g>
+</svg>
