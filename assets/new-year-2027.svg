@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="124" viewBox="0 0 1080 124">
-  <title>2027 新年倒计时</title>
-  <desc>深蓝夜空中的烟花。打开横幅查看北京时间的实时倒计时。</desc>
+  <title>Hello, 2027</title>
+  <desc>Fireworks over a midnight sky. Open the banner for the live Beijing-time countdown.</desc>
   <defs>
     <linearGradient id="night">
       <stop stop-color="#141d35"/>
@@ -137,8 +137,8 @@
   <g transform="translate(238 60) scale(.68)" color="#90ddeb"><g class="burst aqua"><use href="#rays"/></g></g>
   <g transform="translate(849 58) scale(.73)" color="#b4a6ff"><g class="burst violet"><use href="#rays"/></g></g>
   <g transform="translate(974 57) scale(.97)" color="#ffa0a4"><g class="burst rose"><use href="#rays"/></g></g>
-  <g text-anchor="middle" font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif">
-    <text x="540" y="56" fill="#fff1d6" font-size="38" font-weight="700" letter-spacing="3">2027 新年倒计时</text>
-    <text x="540" y="90" fill="#eacda9" font-size="20" letter-spacing="1.2">北京时间 · 查看实时倒计时 →</text>
+  <g text-anchor="middle">
+    <text x="540" y="58" fill="#fff1d6" font-size="48" font-weight="600" font-style="italic" letter-spacing="-1" font-family="Georgia, Times New Roman, serif">Hello, 2027</text>
+    <text x="540" y="90" fill="#eacda9" font-size="15" letter-spacing="2.1" font-family="system-ui, sans-serif">BEIJING TIME · LIVE COUNTDOWN →</text>
   </g>
 </svg>
