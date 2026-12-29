@@ -5,17 +5,7 @@
 
 # 👋 Asympt <img src="./assets/blob-sunglasses.gif" width="32" height="32" alt="Smiling face wearing sunglasses" />
 
-<p align="center">
-  <a href="https://blog.csdn.net/2404_88612611"><img src="./assets/csdn.png" width="32" height="32" alt="CSDN" /></a>
-  &emsp;
-  <a href="https://www.cnblogs.com/doudou0908"><img src="./assets/cnblogs.png" width="32" height="32" alt="博客园 (CNBlogs)" /></a>
-  &emsp;
-  <a href="https://www.jianshu.com/u/cf8642420639"><img src="./assets/jianshu.png" width="32" height="32" alt="简书 (Jianshu)" /></a>
-  &emsp;
-  <a href="https://www.zhihu.com/people/93-19-10-97"><img src="./assets/zhihu.png" width="32" height="32" alt="知乎 (Zhihu)" /></a>
-  <br />
-  <a href="https://doudou0308.github.io/">Personal blog · 个人博客</a>
-</p>
+<a href="https://doudou0308.github.io/new-year-2027.html"><img src="./assets/new-year-2027.svg" width="100%" alt="2027 新年倒计时，点击查看北京时间实时倒计时和烟花" /></a>
 
 <img src="./assets/midnight-nap.svg" width="100%" alt="午夜书桌上，橘猫趴在显示器与暖灯之间打盹，随着呼吸轻轻起伏。" />
 
