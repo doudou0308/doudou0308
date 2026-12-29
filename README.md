@@ -29,7 +29,7 @@
 
 **[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)**　　　 &ensp;代码评测demo　　 `Java 17`&nbsp;`C / C++`&nbsp;`MySQL` 　　&ensp;[Local&nbsp;setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)&nbsp;·&nbsp;[Runtime](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
 
-<br clear="all" />
+<img align="right" src="./assets/cherry-town.svg" width="51%" alt="Three town slimes hopping beneath drifting cherry blossoms" />
 
 #### Other work
 
