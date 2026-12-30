@@ -23,11 +23,11 @@
 
 <img align="right" src="./assets/minecraft-group-and-island.svg" width="49%" alt="Minecraft group photo beside a floating pixel island" />
 
-**[Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)**　二进制样本分析工具　 `Python`&nbsp;`Docker`&nbsp;`Ghidra` 　　　[Windows&nbsp;setup](https://github.com/doudou0308/agent-docker-tools/tree/master/windows-qwen4)&nbsp;·&nbsp;[Releases](https://github.com/doudou0308/agent-docker-tools/releases/latest)
+**[Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)**　二进制样本分析工具    `Python`&nbsp;`Docker`&nbsp;`Ghidra` [Windows&nbsp;setup](https://github.com/doudou0308/agent-docker-tools/tree/master/windows-qwen4)&nbsp;·&nbsp;[Releases](https://github.com/doudou0308/agent-docker-tools/releases/latest)
 
-**[ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)**　&ensp;&thinsp;组卷与试题分析demo　　 `Vue 3`&nbsp;`Spring Boot`&nbsp;`MySQL` 　&ensp;&thinsp;[Architecture](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md)&nbsp;·&nbsp;[Preview](https://github.com/doudou0308/ExamMind_Studio#readme)
+**[ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)**　&ensp;&thinsp;组卷与试题分析demo   `Vue 3`&nbsp;`Spring Boot` &ensp;&thinsp;[Architecture](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md)&nbsp;·&nbsp;[Preview](https://github.com/doudou0308/ExamMind_Studio#readme)
 
-**[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)**　　　 &ensp;代码评测demo　　 `Java 17`&nbsp;`C / C++`&nbsp;`MySQL` 　　&ensp;[Local&nbsp;setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)&nbsp;·&nbsp;[Runtime](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
+**[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)**　&ensp;代码评测demo 　`Java 17`&nbsp;`C / C++`&nbsp;`MySQL` 　&ensp;[Local&nbsp;setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8)&nbsp;·&nbsp;[Runtime](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
 
 <img align="right" src="./assets/cherry-town.svg" width="51%" alt="Three town slimes hopping beneath drifting cherry blossoms" />
 
