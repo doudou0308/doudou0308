@@ -1,12 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="536" height="620" viewBox="0 0 536 620" role="img" aria-labelledby="scene-title scene-description">
   <title id="scene-title">The path from the floating island to Cherry Town</title>
-  <desc id="scene-description">A Minecraft group photo and floating island overlook a winding trail lined with miniature trees and lanterns, leading to a cherry tree and three hopping slimes.</desc>
+  <desc id="scene-description">A Minecraft group photo and floating island overlook a winding path lit by lanterns and fireflies. Two rabbits warm themselves by a campfire on the way to a cherry tree and three hopping slimes.</desc>
   <style>
     .tread-stone { color: #424e55; }
     .tread-lichen { color: #49605a; }
     .tread-blossom { color: #61505d; }
     @media (prefers-color-scheme: light) {
       .pixel-path { opacity: .83; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .sky-light { animation: lantern-rise 7s ease-in-out infinite alternate; }
+      .firefly { animation: glimmer 4.2s ease-in-out infinite alternate; }
+      .camp-flame { animation: flicker 1.8s steps(3) infinite; transform-origin: 0 0; }
+      .cinders { animation: sparks 2.8s steps(7) infinite; }
+      @keyframes lantern-rise {
+        from { transform: translate(-2px,4px); }
+        to { transform: translate(4px,-7px); }
+      }
+      @keyframes glimmer {
+        from { opacity: .28; transform: translate(-3px,2px); }
+        to { opacity: 1; transform: translate(3px,-3px); }
+      }
+      @keyframes flicker {
+        0%,100% { transform: scale(1,1); }
+        32% { transform: scale(.96,.85); }
+        63% { transform: scale(.92,1.08); }
+        81% { transform: scale(1.04,.96); }
+      }
+      @keyframes sparks {
+        0% { opacity: 0; transform: translate(0,4px); }
+        28%,58% { opacity: .95; }
+        100% { opacity: 0; transform: translate(5px,-14px); }
+      }
     }
   </style>
   <defs>
@@ -52,6 +77,59 @@
       <path fill="#684b42" d="M-7-12v-3h2v-3H5v3h2v3H5v7H-5v-7z"/>
       <path fill="#b0885b" d="M-4-13h8v6h-8z"/>
       <path fill="#ddbd78" d="M-2-12h4v4h-4z"/>
+    </g>
+    <radialGradient id="amber-glow">
+      <stop stop-color="#ffc262" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#f08a34" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#f58935" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fly-glow">
+      <stop stop-color="#fbe898" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#d5e776" stop-opacity="0"/>
+    </radialGradient>
+    <g id="paper-light">
+      <circle r="30" fill="url(#amber-glow)"/>
+      <g shape-rendering="crispEdges">
+        <path fill="#8e463b" d="M-8-8h3v-2H6v2h3V5H6v5H-5V6h-3z"/>
+        <path fill="#ce6141" d="M-7-7H7V5H4v3h-8V5h-3z"/>
+        <path fill="#ffac51" d="M-5-6H5V4H3v3h-6V4h-2z"/>
+        <path fill="#ffe084" d="M-3-2h6v7h-6z"/>
+        <path fill="#fff1ba" d="M-1 0h2v4h-2z"/>
+        <path fill="#733e39" d="M-5 8H6v3H-5z"/>
+      </g>
+    </g>
+    <g id="glow-bug">
+      <circle r="9" fill="url(#fly-glow)"/>
+      <path fill="#f9df91" shape-rendering="crispEdges" d="M-1-1h3v3h-3z"/>
+    </g>
+    <g id="string-bulb">
+      <circle cy="5" r="13" fill="url(#amber-glow)"/>
+      <path fill="#8d684e" d="M-1 0h2v4h-2z"/>
+      <path fill="currentColor" d="M-3 3h6v6h-6z"/>
+      <path fill="#ffe5a2" d="M-1 5h2v3h-2z"/>
+    </g>
+    <g id="camp-bunny" shape-rendering="crispEdges">
+      <path fill="#4c4046" d="M-17-5h3v-6h4v-4h7v-13h4v2h2v7h2v-10h5v14h3v3h3v7h-4v3H9v3h-22v-2h-4z"/>
+      <path fill="currentColor" d="M-16-6h4v-4h3v-3h7v-12h3v4h1v5h4v-11h3v13h3v3h2v5h-4v3H7v2h-18v-2h-5z"/>
+      <path fill="#8d7981" opacity=".6" d="M-11-7h3v3h6v-2h2v2h4v2H-9zM2-15h2v3H2zM6-20h2v5H6z"/>
+      <path fill="#ef9c89" d="M0-23h1v7H0zM7-25h1v7H7zM12-7h3v2h-3zM4-8h3v2H4z"/>
+      <path fill="#422f3a" d="M8-12h3v4H8zM-2-3h2v3h-2zM6-3h2v3H6z"/>
+      <path fill="#fff0ce" d="M-15-7h4v3h-4zM-8-12h5v2h-5zM3-15h5v2H3zM9-12h1v1H9z"/>
+    </g>
+    <g id="cap-cluster" shape-rendering="crispEdges">
+      <path fill="#394d48" d="M-18-1h5v-3h5v-3h10v2h9v3h5v4H8v3H-8V3h-10z"/>
+      <path fill="#789061" d="M-11-2v-6h3v4h4v3h-3v2h-5zM9-4h3v-4h3v6H9z"/>
+      <path fill="#cca476" d="M-5-9h4v9h-4zM6-6h3v6H6z"/>
+      <path fill="#a04940" d="M-12-9v-4h3v-4h3v-2h6v2h3v3h3v6h-16v-1zM2-6v-3h3v-3h6v2h2v5H2z"/>
+      <path fill="#e38357" d="M-10-13h3v-3h7v2h3v3h-13zM5-10h5v2H5z"/>
+      <path fill="#ffe2a2" d="M-7-15h3v3h-3zM0-12h2v2H0zM7-10h2v2H7z"/>
+    </g>
+    <g id="wildflowers" shape-rendering="crispEdges">
+      <path fill="#455f52" d="M-11 0h4v-4h4v-5h2v8h3v-4h3v-6h2v9h4v3H3v2H-8V2h-3z"/>
+      <path fill="#829965" d="M-8-6h3v3h-3zM-2-5h4v3h-4zM7-7h3v2H7z"/>
+      <path fill="#ecac75" d="M-5-11h5v5h-5z"/>
+      <path fill="#d38d9c" d="M3-13h5v4H3z"/>
+      <path fill="#ffe29c" d="M-4-10h2v2h-2zM5-12h2v2H5z"/>
     </g>
   </defs>
 <svg x="20" y="0" xmlns="http://www.w3.org/2000/svg" width="516" height="158" viewBox="0 0 516 158">
@@ -271,6 +349,55 @@
     <use href="#path-stone" class="tread-blossom" transform="translate(154 495) scale(-0.75 0.75)" opacity="0.66"/>
     <use href="#path-stone" class="tread-blossom" transform="translate(174 500) scale(0.64)" opacity="0.66"/>
     <use href="#path-stone" class="tread-blossom" transform="translate(193 508) scale(0.5)" opacity="0.66"/>
+    <g id="woodland-camp">
+      <use href="#pine-sprig" transform="translate(30 267) scale(1.33)" opacity=".71"/>
+      <use href="#pine-sprig" transform="translate(177 263) scale(-1.54 1.54)" opacity=".79"/>
+      <use href="#pine-sprig" transform="translate(204 269) scale(.94)" opacity=".65"/>
+      <g shape-rendering="crispEdges">
+        <path fill="#232d33" d="M4 273h13v-5h24v-3h18v-3h34v3h35v-4h37v3h24v6h21v4h10v7h-9v4h-32v5h-17v7h-30v-3H92v-4H53v-4H26v-5H9v-3H4z"/>
+        <path fill="#40594e" d="M4 271h14v-5h20v-4h21v-2h36v3h31v-4h31v-2h15v5h17v5h20v3h11v6h-28v4h-28v4h-34v-3H88v-2H53v-3H18v-2H4z"/>
+        <path fill="#677c55" d="M12 269h19v-3h27v4H44v3H21v-2h-9zM66 264h38v4H93v3H70zM127 264h22v-3h17v4h-10v4h-22v-2h-7zM179 269h16v4h-16z"/>
+        <path fill="#3a3e3f" d="M22 279h26v3H22zM76 284h18v3H76zM108 286h32v4h-32zM162 284h9v3h-9zM191 279h13v3h-13z"/>
+        <path fill="#79563f" d="M22 198h5v71h-5zM167 200h5v65h-5z"/>
+        <path fill="#bf8959" d="M22 200h2v60h-2zM167 201h2v55h-2zM20 200h9v4h-9zM165 201h9v4h-9z"/>
+        <path fill="#726451" d="M24 204h10v3h11v3h12v3h12v2h14v2h30v-2h14v-2h13v-3h13v-3h11v-3h7v2h-6v3h-11v3h-13v3h-13v2h-14v2H82v-2H68v-2H56v-3H44v-3H33v-3h-9z"/>
+        <use href="#string-bulb" x="35" y="207" color="#ed8a55"/>
+        <use href="#string-bulb" x="55" y="211" color="#efc365"/>
+        <use href="#string-bulb" x="76" y="216" color="#de7555"/>
+        <use href="#string-bulb" x="98" y="218" color="#ffd181"/>
+        <use href="#string-bulb" x="120" y="216" color="#e77c55"/>
+        <use href="#string-bulb" x="141" y="211" color="#f6ce78"/>
+        <use href="#string-bulb" x="161" y="207" color="#e78764"/>
+      </g>
+      <ellipse cx="97" cy="272" rx="66" ry="16" fill="url(#amber-glow)"/>
+      <use href="#camp-bunny" transform="translate(58 269) scale(.95)" color="#eedbc3"/>
+      <use href="#camp-bunny" transform="translate(136 268) scale(-.79 .79)" color="#d59b6a"/>
+      <g transform="translate(97 271)">
+        <circle cy="-12" r="44" fill="url(#amber-glow)"/>
+        <g shape-rendering="crispEdges">
+          <path fill="#4a3635" d="M-17-3h5v-5h6v3H6v-4h7v6h4v7h-34z"/>
+          <path fill="#ac6644" d="M-14-5h7v3h14v-3h7v5H8v3H-8V0h-6z"/>
+          <path fill="#e4a057" d="M-14-4h5v5h-5zM8-5h5v4H8z"/>
+          <g class="camp-flame">
+            <path fill="#c45532" d="M-12-6v-10h4v4h3v-10h4v-10h4v6h3v5h3v7h3v9H7v3H-7v-4z"/>
+            <path fill="#fc9639" d="M-9-6v-6h4v-3h3v-7h3v-5h2v7h3v6h3v8H6v3H-6v-3z"/>
+            <path fill="#ffdc54" d="M-6-5v-6h3v-5h3v-3h2v8h4v7H-5z"/>
+            <path fill="#fff3b0" d="M-3-3v-6h2v-3h2v4h2v5z"/>
+          </g>
+          <path class="cinders" fill="#f8c263" d="M-7-28h2v3h-2zM5-34h3v3H5zM-3-38h2v2h-2z"/>
+        </g>
+      </g>
+      <use href="#cap-cluster" transform="translate(19 275) scale(.8)"/>
+      <use href="#wildflowers" transform="translate(42 278) scale(.8)"/>
+      <use href="#wildflowers" transform="translate(154 275)"/>
+      <use href="#cap-cluster" transform="translate(191 273) scale(-.8 .8)"/>
+      <g opacity=".82">
+        <use href="#path-stone" transform="translate(105 284) scale(.56)" color="#867058"/>
+        <use href="#path-stone" transform="translate(117 295) scale(.6)" color="#736456"/>
+        <use href="#path-stone" transform="translate(133 301) scale(-.65 .65)" color="#625d52"/>
+        <use href="#path-stone" transform="translate(148 306) scale(.68)" color="#575950"/>
+      </g>
+    </g>
     <g opacity=".89">
       <use href="#pine-sprig" transform="translate(510 236) scale(.68)"/>
       <use href="#round-canopy" transform="translate(354 257) scale(.81)"/>
@@ -284,6 +411,38 @@
     <g shape-rendering="crispEdges">
       <path fill="#597767" opacity=".55" d="M493 218h3v2h-3zM433 279h3v2h-3zM370 296h4v2h-4zM300 275h3v2h-3zM256 316h3v3h-3zM219 281h2v3h-2zM201 325h4v2h-4zM159 326h2v3h-2zM114 349h3v2h-3zM48 394h3v3h-3zM71 463h3v2h-3z"/>
       <path fill="#b2889c" opacity=".48" d="M51 460h4v2h-4zM87 476h3v3h-3zM108 463h3v2h-3zM137 504h3v2h-3zM162 509h3v3h-3zM185 518h4v2h-4z"/>
+    </g>
+    <g id="lantern-night">
+      <g transform="translate(236 204) scale(.75)"><g class="sky-light" style="animation-delay:-4s"><use href="#paper-light"/></g></g>
+      <g transform="translate(312 229) scale(.48)" opacity=".78"><g class="sky-light" style="animation-delay:-1s"><use href="#paper-light"/></g></g>
+      <g transform="translate(402 178) scale(.91)"><g class="sky-light" style="animation-delay:-6s"><use href="#paper-light"/></g></g>
+      <g transform="translate(446 218) scale(.43)" opacity=".74"><g class="sky-light" style="animation-delay:-2s"><use href="#paper-light"/></g></g>
+      <g transform="translate(284 358) scale(.85)"><g class="sky-light" style="animation-delay:-5s"><use href="#paper-light"/></g></g>
+      <g transform="translate(211 403) scale(.54)" opacity=".8"><g class="sky-light"><use href="#paper-light"/></g></g>
+      <g fill="url(#amber-glow)">
+        <circle cx="400" cy="287" r="20"/><circle cx="102" cy="395" r="21"/><circle cx="172" cy="471" r="19"/>
+      </g>
+      <use href="#wildflowers" transform="translate(499 249) scale(.82)"/>
+      <use href="#cap-cluster" transform="translate(389 251) scale(-.76 .76)"/>
+      <use href="#wildflowers" transform="translate(331 260) scale(.73)"/>
+      <use href="#wildflowers" transform="translate(258 277) scale(.71)"/>
+      <use href="#cap-cluster" transform="translate(312 319) scale(.82)"/>
+      <use href="#wildflowers" transform="translate(291 320) scale(.72)"/>
+      <use href="#wildflowers" transform="translate(179 361) scale(.7)"/>
+      <use href="#cap-cluster" transform="translate(123 387) scale(-.75 .75)"/>
+      <use href="#wildflowers" transform="translate(51 373) scale(.93)"/>
+      <use href="#wildflowers" transform="translate(143 465) scale(.88)"/>
+      <g class="firefly">
+        <use href="#glow-bug" x="55" y="191"/><use href="#glow-bug" x="227" y="261"/>
+        <use href="#glow-bug" x="377" y="210"/><use href="#glow-bug" x="436" y="296"/>
+        <use href="#glow-bug" x="245" y="380"/><use href="#glow-bug" x="84" y="424"/>
+      </g>
+      <g class="firefly" style="animation-delay:-3.3s">
+        <use href="#glow-bug" x="14" y="237"/><use href="#glow-bug" x="197" y="202"/>
+        <use href="#glow-bug" x="284" y="190"/><use href="#glow-bug" x="420" y="230"/>
+        <use href="#glow-bug" x="190" y="342"/><use href="#glow-bug" x="377" y="340"/>
+        <use href="#glow-bug" x="63" y="325"/><use href="#glow-bug" x="163" y="418"/>
+      </g>
     </g>
   </g>
 <svg x="0" y="374" xmlns="http://www.w3.org/2000/svg" width="536" height="246" viewBox="-38 0 194 89" role="img" aria-labelledby="cherry-title cherry-desc">

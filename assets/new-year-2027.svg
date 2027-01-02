@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="225" viewBox="0 0 900 225">
-<title>Hello, 2027</title>
+<title>Hello, 2027. Happy New Year!</title>
 
 <defs>
   <linearGradient id="night"><stop stop-color="#1c2029"/><stop offset="1" stop-color="#131b29"/></linearGradient>
@@ -10,7 +10,7 @@
   <path d="M106 116v12m-6-6h12m-33-31v8m-4-4h8"/>
 </g>
 <g text-anchor="middle" fill="#f8e7c6">
-  <text x="450" y="107" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="62">Hello, 2027</text>
-  <text x="450" y="160" font-family="system-ui, sans-serif" font-size="22" letter-spacing="2" fill="#c5b493">BEIJING TIME · LIVE COUNTDOWN</text>
+  <text x="450" y="78" font-family="Georgia, Times New Roman, serif" font-size="36" fill="#d8be8e">Hello, 2027</text>
+  <text x="450" y="151" font-family="Georgia, Times New Roman, serif" font-size="58" font-weight="bold" font-variant="small-caps">Happy New Year!</text>
 </g>
 </svg>

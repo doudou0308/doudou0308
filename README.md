@@ -8,20 +8,17 @@
 <p align="center">
   <img src="./assets/pixel-lantern.svg" width="12%" alt="" />
   &nbsp;
-  <a href="https://doudou0308.github.io/new-year-2027.html">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/new-year-2027.svg" />
-      <source type="image/gif" srcset="https://count.live/email.gif?date=2027-01-01T00%3A00%3A00%2B08%3A00&amp;tz=Asia%2FShanghai&amp;title=Hello%2C%202027&amp;subtitle=BEIJING%20%C2%B7%20UTC%2B08%3A00&amp;end=Happy%20New%20Year!&amp;font=cinzel&amp;fg=fff0d2&amp;bg=171e2a&amp;units=d%2Ch%2Cm%2Cs&amp;shape=banner&amp;pad=small&amp;hide=date&amp;w=900" />
-      <img src="./assets/new-year-2027.svg" width="52%" alt="Hello, 2027. Open the live countdown to midnight Beijing time." />
-    </picture>
-  </a>
+  <a href="https://doudou0308.github.io/new-year-2027.html"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/new-year-2027.svg" />
+    <source type="image/gif" srcset="https://count.live/email.gif?date=2027-01-01T00%3A00%3A00%2B08%3A00&amp;tz=Asia%2FShanghai&amp;title=Hello%2C%202027&amp;subtitle=BEIJING%20%C2%B7%20UTC%2B08%3A00&amp;end=Happy%20New%20Year!&amp;font=cinzel&amp;fg=fff0d2&amp;bg=171e2a&amp;units=d%2Ch%2Cm%2Cs&amp;shape=banner&amp;pad=small&amp;hide=date&amp;w=900" />
+    <img src="./assets/new-year-2027.svg" width="64%" alt="Hello, 2027. Happy New Year!" /></picture></a>
   &nbsp;
   <img src="./assets/purple-dragon.svg" width="12%" alt="" />
 </p>
 
 ## Selected projects
 
-<img align="right" src="./assets/minecraft-cherry-path.svg" width="51%" alt="Minecraft group photo and a floating island, with a dim pixel path leading to a cherry tree sheltering three slimes" />
+<img align="right" src="./assets/minecraft-cherry-path.svg" width="51%" alt="Minecraft group photo and a floating island, with a lantern-lit path past a campfire and rabbits to a cherry tree sheltering three slimes" />
 
 **[Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)** · 二进制样本分析工具\
 `Python` `Docker` `Ghidra`\
@@ -29,7 +26,7 @@
 
 **[ExamMind Studio](https://github.com/doudou0308/ExamMind_Studio)** · 组卷与试题分析 demo\
 `Vue 3` `Spring Boot`\
-[Architecture](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md) · [Preview](https://github.com/doudou0308/ExamMind_Studio#readme)
+<img align="right" src="./assets/woodland-cottage.svg" width="18%" alt="A tiny woodland cottage with glowing windows and smoke rising from the chimney" />[Architecture](https://github.com/doudou0308/ExamMind_Studio/blob/main/docs/architecture.md) · [Preview](https://github.com/doudou0308/ExamMind_Studio#readme)
 
 **[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)** · 代码评测 demo\
 `Java 17` `C / C++` `MySQL`\
