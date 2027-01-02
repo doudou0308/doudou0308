@@ -21,7 +21,7 @@
 
 ## Selected projects
 
-<img align="right" src="./assets/minecraft-group-and-island.svg" width="49%" alt="Minecraft group photo beside a floating pixel island" />
+<img align="right" src="./assets/minecraft-cherry-path.svg" width="51%" alt="Minecraft group photo and a floating island, with a dim pixel path leading to a cherry tree sheltering three slimes" />
 
 **[Agent Docker Tools](https://github.com/doudou0308/agent-docker-tools)** · 二进制样本分析工具\
 `Python` `Docker` `Ghidra`\
@@ -34,8 +34,6 @@
 **[MultiLang OJ](https://github.com/doudou0308/MultiLang-OJ-LLM)** · 代码评测 demo\
 `Java 17` `C / C++` `MySQL`\
 [Local setup](https://github.com/doudou0308/MultiLang-OJ-LLM#%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8) · [Runtime](https://github.com/doudou0308/MultiLang-OJ-LLM#运行边界)
-
-<img align="right" src="./assets/cherry-town.svg" width="51%" alt="Three town slimes hopping beneath drifting cherry blossoms" />
 
 #### Other work
 
