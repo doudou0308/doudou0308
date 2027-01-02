@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="536" height="542" viewBox="0 0 536 542" role="img" aria-labelledby="scene-title scene-description">
+<svg xmlns="http://www.w3.org/2000/svg" width="536" height="620" viewBox="0 0 536 620" role="img" aria-labelledby="scene-title scene-description">
   <title id="scene-title">The path from the floating island to Cherry Town</title>
-  <desc id="scene-description">A Minecraft group photo and floating island overlook a dim stone path leading to a cherry tree and three hopping slimes.</desc>
+  <desc id="scene-description">A Minecraft group photo and floating island overlook a winding trail lined with miniature trees and lanterns, leading to a cherry tree and three hopping slimes.</desc>
   <style>
     .tread-stone { color: #424e55; }
     .tread-lichen { color: #49605a; }
@@ -15,6 +15,43 @@
       <path fill="currentColor" d="M-13-3h4v-3h5v-3h8v3h5v3h4v5H9v3H4v3h-8V5h-5V2h-4z"/>
       <path fill="#acb5a4" opacity=".22" d="M-9-3h5v-3h8v2h-8v3h-5zM4 3h5v2H4z"/>
       <path fill="#19232b" opacity=".45" d="M-10 1h4v2h-4zM0-2h4v3H0z"/>
+    </g>
+
+    <g id="trail-ground" shape-rendering="crispEdges">
+      <path fill="#222c30" d="M-21-2h5v-4h9v-2H8v2h9v4h5v6h-4v4h-7v3H-9V8h-8V6h-4z"/>
+      <path fill="currentColor" d="M-21-2h5v-4h9v-2H8v2h9v4h5v5h-5v2h-9v2H-8V5h-9V3h-4z"/>
+      <path fill="#859484" opacity=".32" d="M-15-2h7v-3h9v2h-9v3h-7zM6 2h11v2H6z"/>
+      <path fill="#222932" d="M-13 4h4v5h-4zM12 4h4v3h-4z"/>
+    </g>
+    <g id="pine-sprig" shape-rendering="crispEdges">
+      <use href="#trail-ground" style="color:#3c514b"/>
+      <path fill="#534941" d="M-3 0v-17H3V0z"/>
+      <path fill="#715d4b" d="M-2-13h2v12h-2z"/>
+      <path fill="#273e3d" d="M-3-44h6v4h4v5h3v5h4v5h4v6h3v5h-7v3H6v3H-6v-2h-7v-3h-7v-6h4v-5h4v-6h4v-5h3z"/>
+      <path fill="#3d5b50" d="M-3-44h6v7h4v6h3v5h5v5H8v3H1v3h-9v-2h-9v-4h6v-6h4v-7h3z"/>
+      <path fill="#537365" d="M-3-41h5v6h3v4h3v4H1v4h-6v2h-7v-3h5v-6h3zM3-16h8v3H3z"/>
+    </g>
+    <g id="round-canopy" shape-rendering="crispEdges">
+      <use href="#trail-ground" style="color:#495641"/>
+      <path fill="#544238" d="M-4 1v-20h-5v-6h4v3h7v-8h4v7h5v-3h5v5h-5v5H5V1h-4v2h-8V1z"/>
+      <path fill="#826b50" d="M-2-18h3v16h-3zM5-19h4v-3h3v4H5z"/>
+      <path fill="#314539" d="M-25-35h5v-7h6v-6h11v-3H8v4h10v5h6v7h5v10h-5v5h-9v4H6v-4H-5v3h-9v-3h-9v-7h-4z"/>
+      <path fill="#4a6446" d="M-19-40h7v-6H0v-3h8v4h9v5h6v9h-5v4H8v4H0v-3h-9v3h-9v-6h-6v-5h5z"/>
+      <path fill="#71835a" d="M-11-43h10v-3h8v3h7v3H8v4H-1v3h-8v-3h-7v-3h5zM13-33h6v4h-6zM-20-30h4v3h-4z"/>
+    </g>
+    <g id="blossom-sapling" shape-rendering="crispEdges">
+      <use href="#trail-ground" style="color:#504658"/>
+      <path fill="#5d4850" d="M-3 2v-14h-4v-6h-4v-4h5v3h5v4h3v-9h3v5h5v-4h4v5h-4v5H3V2z"/>
+      <path fill="#8f6876" d="M-1-12h2v13h-2zM5-16h4v-2h3v2H9v2H5z"/>
+      <path fill="#5a4962" d="M-21-29h6v-6h8v-5H5v3h9v4h7v7h3v6h-8v4H4v-3h-7v3h-10v-4h-8z"/>
+      <path fill="#835f7a" d="M-15-31h8v-5h10v-2h5v4h7v4h6v5h-4v5H8v-4H1v3h-9v-4h-8z"/>
+      <path fill="#ad8096" d="M-8-32h6v-3h7v2h7v4H2v3h-6v-3h-7zM13-27h4v3h-4z"/>
+    </g>
+    <g id="trail-lantern" shape-rendering="crispEdges">
+      <path fill="#544c46" d="M-2 1v-13H1V1h3v2h-9V1z"/>
+      <path fill="#684b42" d="M-7-12v-3h2v-3H5v3h2v3H5v7H-5v-7z"/>
+      <path fill="#b0885b" d="M-4-13h8v6h-8z"/>
+      <path fill="#ddbd78" d="M-2-12h4v4h-4z"/>
     </g>
   </defs>
 <svg x="20" y="0" xmlns="http://www.w3.org/2000/svg" width="516" height="158" viewBox="0 0 516 158">
@@ -195,21 +232,61 @@
 <rect x="106" y="70" width="1.5" height="1.5" fill="#679eab"/></g>
 </svg>
   <g class="pixel-path" aria-hidden="true">
-    <use href="#path-stone" class="tread-lichen" transform="translate(458 132) scale(.45)" opacity=".62"/>
-    <use href="#path-stone" class="tread-lichen" transform="translate(447 151) scale(.61)" opacity=".76"/>
-    <use href="#path-stone" class="tread-stone" transform="translate(429 171) scale(.67)" opacity=".80"/>
-    <use href="#path-stone" class="tread-stone" transform="translate(412 192) scale(.79)" opacity=".84"/>
-    <use href="#path-stone" class="tread-lichen" transform="translate(406 214) scale(.85)" opacity=".89"/>
-    <use href="#path-stone" class="tread-stone" transform="translate(411 237) scale(.93)" opacity=".90"/>
-    <use href="#path-stone" class="tread-blossom" transform="translate(425 260) scale(.87)" opacity=".88"/>
-    <use href="#path-stone" class="tread-blossom" transform="translate(443 283) scale(.84)" opacity=".87"/>
-    <use href="#path-stone" class="tread-blossom" transform="translate(451 305) scale(.78)" opacity=".87"/>
-    <use href="#path-stone" class="tread-blossom" transform="translate(446 326) scale(.7)" opacity=".78"/>
-    <use href="#path-stone" class="tread-blossom" transform="translate(436 345) scale(.6)" opacity=".75"/>
-    <path fill="#708479" opacity=".32" shape-rendering="crispEdges" d="M444 159h2v2h-2zM416 177h2v2h-2zM394 219h2v2h-2zM419 226h2v2h-2zM432 273h2v2h-2z"/>
-    <path fill="#9a7488" opacity=".4" shape-rendering="crispEdges" d="M433 290h3v2h-3zM456 313h2v2h-2zM425 335h3v2h-3z"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#17232a" stroke-width="13" stroke-opacity=".7" d="M450 133C473 159 484 181 478 209C474 259 424 271 353 281C280 294 228 294 174 309C108 324 78 356 67 397C57 442 91 482 154 495C169 499 182 502 193 508"/>
+      <path stroke="#384345" stroke-width="3" stroke-opacity=".58" d="M450 133C473 159 484 181 478 209C474 259 424 271 353 281C280 294 228 294 174 309C108 324 78 356 67 397C57 442 91 482 154 495C169 499 182 502 193 508"/>
+    </g>
+    <use href="#path-stone" class="tread-lichen" transform="translate(450 133) scale(0.43)" opacity="0.68"/>
+    <use href="#path-stone" class="tread-lichen" transform="translate(462 149) scale(0.52)" opacity="0.68"/>
+    <use href="#path-stone" class="tread-lichen" transform="translate(471 166) scale(-0.58 0.58)" opacity="0.68"/>
+    <use href="#path-stone" class="tread-lichen" transform="translate(477 186) scale(0.69)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-lichen" transform="translate(479 206) scale(-0.73 0.73)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-lichen" transform="translate(474 225) scale(0.78)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-lichen" transform="translate(463 242) scale(0.81)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-lichen" transform="translate(445 254) scale(-0.84 0.84)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-lichen" transform="translate(423 263) scale(0.83)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(400 270) scale(0.87)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(376 276) scale(0.87)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(352 281) scale(0.8)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(328 285) scale(-0.88 0.88)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(304 289) scale(0.79)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(280 292) scale(0.89)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(256 295) scale(0.84)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(232 298) scale(0.92)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(208 301) scale(-0.8 0.8)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(185 306) scale(0.92)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(163 312) scale(0.86)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(142 319) scale(0.93)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(123 329) scale(0.83)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(105 341) scale(-0.93 0.93)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(90 355) scale(0.87)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(78 371) scale(0.91)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(69 390) scale(0.92)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(66 410) scale(0.95)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-stone" transform="translate(71 430) scale(-0.9 0.9)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-blossom" transform="translate(81 450) scale(0.91)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-blossom" transform="translate(96 466) scale(0.83)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-blossom" transform="translate(115 478) scale(0.86)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-blossom" transform="translate(135 488) scale(0.81)" opacity="0.87"/>
+    <use href="#path-stone" class="tread-blossom" transform="translate(154 495) scale(-0.75 0.75)" opacity="0.66"/>
+    <use href="#path-stone" class="tread-blossom" transform="translate(174 500) scale(0.64)" opacity="0.66"/>
+    <use href="#path-stone" class="tread-blossom" transform="translate(193 508) scale(0.5)" opacity="0.66"/>
+    <g opacity=".89">
+      <use href="#pine-sprig" transform="translate(510 236) scale(.68)"/>
+      <use href="#round-canopy" transform="translate(354 257) scale(.81)"/>
+      <use href="#pine-sprig" transform="translate(278 268) scale(.56)"/>
+      <use href="#round-canopy" transform="translate(154 362) scale(-.70 .70)"/>
+      <use href="#blossom-sapling" transform="translate(40 445) scale(.77)"/>
+      <use href="#trail-lantern" transform="translate(400 294) scale(.75)"/>
+      <use href="#trail-lantern" transform="translate(102 403) scale(.8)"/>
+      <use href="#trail-lantern" transform="translate(172 478) scale(.7)"/>
+    </g>
+    <g shape-rendering="crispEdges">
+      <path fill="#597767" opacity=".55" d="M493 218h3v2h-3zM433 279h3v2h-3zM370 296h4v2h-4zM300 275h3v2h-3zM256 316h3v3h-3zM219 281h2v3h-2zM201 325h4v2h-4zM159 326h2v3h-2zM114 349h3v2h-3zM48 394h3v3h-3zM71 463h3v2h-3z"/>
+      <path fill="#b2889c" opacity=".48" d="M51 460h4v2h-4zM87 476h3v3h-3zM108 463h3v2h-3zM137 504h3v2h-3zM162 509h3v3h-3zM185 518h4v2h-4z"/>
+    </g>
   </g>
-<svg x="0" y="296" xmlns="http://www.w3.org/2000/svg" width="536" height="246" viewBox="-38 0 194 89" role="img" aria-labelledby="cherry-title cherry-desc">
+<svg x="0" y="374" xmlns="http://www.w3.org/2000/svg" width="536" height="246" viewBox="-38 0 194 89" role="img" aria-labelledby="cherry-title cherry-desc">
   <title id="cherry-title">Town slimes under the cherry tree</title>
   <desc id="cherry-desc">Mystic, Nerdy and Diva Slimes take turns hopping as cherry petals drift past them.</desc>
   <style>
