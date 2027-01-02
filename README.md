@@ -6,14 +6,12 @@
 # 👋 Asympt <img src="./assets/blob-sunglasses.gif" width="32" height="32" alt="Smiling face wearing sunglasses" />
 
 <p align="center">
-  <img src="./assets/pixel-lantern.svg" width="12%" alt="" />
-  &nbsp;
+  <img src="./assets/pixel-lantern.svg" width="14%" alt="" />&nbsp;
   <a href="https://doudou0308.github.io/new-year-2027.html"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/new-year-2027.svg" />
     <source type="image/gif" srcset="https://count.live/email.gif?date=2027-01-01T00%3A00%3A00%2B08%3A00&amp;tz=Asia%2FShanghai&amp;title=Hello%2C%202027&amp;subtitle=BEIJING%20%C2%B7%20UTC%2B08%3A00&amp;end=Happy%20New%20Year!&amp;font=cinzel&amp;fg=fff0d2&amp;bg=171e2a&amp;units=d%2Ch%2Cm%2Cs&amp;shape=banner&amp;pad=small&amp;hide=date&amp;w=900" />
     <img src="./assets/new-year-2027.svg" width="64%" alt="Hello, 2027. Happy New Year!" /></picture></a>
-  &nbsp;
-  <img src="./assets/purple-dragon.svg" width="12%" alt="" />
+  &nbsp;<img src="./assets/purple-dragon.svg" width="14%" alt="" />
 </p>
 
 ## Selected projects

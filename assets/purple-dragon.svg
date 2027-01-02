@@ -1,24 +1,136 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="144" height="112" viewBox="0 0 144 112">
-<title>Original purple voxel dragon</title>
-<g transform="scale(2)"><defs><radialGradient id="glow-0" gradientUnits="userSpaceOnUse" cx="35" cy="31" fr="2" r="24"><stop offset="0" stop-color="#8b64b3" stop-opacity="0.30196078431372547"/><stop offset="1" stop-color="black" stop-opacity="0"/></radialGradient></defs>
-<rect x="9" y="6" width="52" height="50" fill="url(#glow-0)"/>
-<polygon points="33,27 26,21 24,13 30,9 34,16 37,14 44,24" fill="#493762"/>
-<polygon points="30,13 34,19 37,18 41,24 34,24 29,21" fill="#80649e"/>
-<polygon points="43,31 51,36 57,36 57,32 62,32 62,27 67,28 67,34 64,34 64,39 53,41 43,36" fill="#5d4176"/>
-<polygon points="62,28 62,22 68,24 67,30 64,32" fill="#a27bbf"/>
-<polygon points="20,26 27,26 31,29 40,27 49,31 45,39 32,42 24,38 20,33" fill="#705187"/>
-<polygon points="24,33 33,36 43,33 47,36 45,40 32,43 25,39" fill="#493458"/>
-<polygon points="28,37 32,38 32,45 25,45 25,42 28,42" fill="#624876"/>
-<polygon points="39,37 43,37 43,43 38,44 36,42 39,41" fill="#806092"/>
-<polygon points="31,31 36,23 35,16 42,9 53,7 51,13 60,14 55,19 61,23 54,25 53,29 43,28 38,34" fill="#675185"/>
-<polygon points="39,20 42,13 49,11 47,16 54,16 48,21 55,23 47,24 43,27 36,31" fill="#b292d1"/>
-<polygon points="42,18 49,16 46,20 50,22 43,23 39,29" fill="#d3b2e8"/>
-<polygon points="12,28 12,23 16,23 16,20 24,20 28,24 28,32 22,34 12,32 8,31 8,28" fill="#9675ad"/>
-<polygon points="8,28 16,28 20,30 27,29 28,33 22,35 12,33 8,32" fill="#5d466f"/>
-<polygon points="17,22 14,18 14,14 18,16 21,21" fill="#c69d7b"/>
-<polygon points="23,21 23,16 27,13 28,16 26,22" fill="#ecc08a"/>
-<rect x="16" y="25" width="2" height="2" fill="#ffd48d"/>
-<rect x="5" y="35" width="2" height="2" fill="#c89beba8"/>
-<rect x="62" y="13" width="1" height="1" fill="#c89beba8"/>
-<rect x="54" y="46" width="2" height="1" fill="#c89beba8"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="192" viewBox="0 0 84 96" role="img" aria-labelledby="title desc">
+  <title id="title">Moonlit crystal island</title>
+  <desc id="desc">A little purple dragon hovers above a cluster of glowing crystals under a crescent moon.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .twinkle { animation: sparkle 3.6s ease-in-out infinite alternate; }
+      .late { animation-delay: -2.7s; }
+      @keyframes sparkle { from { opacity: .38; } to { opacity: 1; } }
+      .dragon { animation: glide 5.6s ease-in-out infinite alternate; }
+      @keyframes glide { from { transform: translateY(1px); } to { transform: translateY(-2.5px); } }
+    }
+  </style>
+  <defs>
+    <radialGradient id="light">
+      <stop stop-color="#c4acff" stop-opacity=".62"/>
+      <stop offset=".45" stop-color="#aa7aea" stop-opacity=".21"/>
+      <stop offset="1" stop-color="#9761d9" stop-opacity="0"/>
+    </radialGradient>
+    <g id="spark" shape-rendering="crispEdges">
+      <path fill="currentColor" d="M-1-4h2v3h2v2H1v3h-2V1h-2v-2h2z"/>
+      <path fill="#ffefbf" d="M-1-1h2v2h-2z"/>
+    </g>
+    <g id="shard">
+      <path fill="#4b485a" d="M-3 0 0-1.5 3 0 0 1.5Z"/>
+      <path fill="#39374b" d="M-3 0 0 1.5V5l-3-2z"/>
+      <path fill="#242835" d="M3 0 0 1.5V5l3-2z"/>
+    </g>
+    <g id="amethyst">
+      <path fill="#543c82" d="M-5-12l5-8 5 6v12L0 1l-5-3z"/>
+      <path fill="#916ad0" d="M-5-12l5 2V1l-5-3z"/>
+      <path fill="#725498" d="M5-14l-5 4V1l5-3z"/>
+      <path fill="#d4adf5" d="M0-20v10l-5-2z"/>
+      <path fill="#b383da" d="M0-20l5 6-5 4z"/>
+      <path fill="#f4d8ff" d="M0-20l-2 8-3 .5z"/>
+      <path fill="#b991e5" d="M-4-10l1 .5V-4l-1-.5z"/>
+    </g>
+    <g id="aqua">
+      <path fill="#477692" d="M-4-9l4-6 4 5v9L0 1l-4-2z"/>
+      <path fill="#73b6c7" d="M-4-9l4 2v8l-4-2z"/>
+      <path fill="#b1ecde" d="M0-15v8l-4-2z"/>
+      <path fill="#80cecc" d="M0-15l4 5-4 3z"/>
+    </g>
+  </defs>
+  <g transform="translate(19 13)">
+    <circle r="15" fill="url(#light)" opacity=".45"/>
+    <g shape-rendering="crispEdges">
+      <path fill="#d5995e" d="M-4-8h5v2h-3v2h-2v6h2v2h3v1h5V3h2v3H6v2H2v1h-6V8h-3V5h-2v-9h2v-2h3z"/>
+      <path fill="#ffda8b" d="M-4-8h5v1h-3v2h-2v7h2v2h3v1h5V3h2v2H5v2H1v1h-5V6h-2V4h-2v-8h2v-2h2z"/>
+      <path fill="#fff3c1" d="M-5-6h2v2h-2v6h-2v-6h2zM-3 4h3v2h-3z"/>
+    </g>
+    <use href="#spark" transform="translate(5 -3) scale(.53)" color="#f7c87c" class="twinkle"/>
+  </g>
+  <g color="#b8a6f4" class="twinkle">
+    <use href="#spark" x="39" y="9"/>
+    <use href="#spark" transform="translate(72 23) scale(.7)"/>
+    <use href="#spark" transform="translate(7 28) scale(.5)"/>
+  </g>
+  <g class="twinkle late">
+    <path fill="#8e7eba" d="M62 10h6v-2h6v1h-5v2h-6v2h-5v2h-3v-2h3v-2h4z"/>
+    <use href="#spark" transform="translate(55 14) scale(.94)" color="#f2c07e"/>
+  </g>
+  <path fill="#c8b0ed" d="M5 18h1v1H5zM30 18h2v1h-2zM43 15h1v1h-1zM49 5h1v1h-1zM63 19h1v1h-1zM74 30h2v1h-2zM77 49h1v1h-1zM11 78h1v1h-1zM51 90h1v1h-1z"/>
+  <g id="island" transform="translate(84 0) scale(-1 1)">
+    <path fill="#292939" d="M6 60h72v8l-8 4v5l-9 4v-3l-5 2v6l-9 5-5-2-7 3-9-5v-6l-10-5v-4L6 67z"/>
+    <path fill="#484151" d="M6 62l11 4v8l-11-6zM17 67l10 4v10l-10-5zM27 72l9 4v15l-9-4zM37 76l10 4v9l-10-4zM49 77l7-3v9l-7 4z"/>
+    <path fill="#605160" d="M9 65l8 3v4l-8-4zM18 68l8 3v5l-8-3zM28 76l7 3v5l-7-3z"/>
+    <path fill="#353348" d="M36 76l6 2v11l-6 3zM57 74l6-3v6l-6 3zM69 67l8-4v5l-8 4z"/>
+    <path fill="#202533" d="M42 77l8-4v12l-8 4zM62 70l7-3v10l-7 4zM17 76l9 4v3l-9-4z"/>
+    <path fill="#554b75" d="M6 60l36 15v5L6 65z"/>
+    <path fill="#423b62" d="M78 60 42 75v5l36-15z"/>
+    <path fill="#746390" d="M6 60 42 45 78 60 42 75z"/>
+    <path fill="#51486c" d="M6 60 42 45 78 60 59 68 44 62 28 67 17 62 13 63z"/>
+    <path fill="#9c81b1" d="M16 64l8-3 10 4-8 3zM29 70l6-3 7 3-6 3zM53 69l7-3 5 1-8 4z"/>
+    <path fill="#7766a0" d="M11 63l5 2v7l-5-2zM21 66l4 2v4l-4-2zM29 70l4 2v5l-4-2zM56 70l6-3v5l-6 3z"/>
+    <path fill="#625192" d="M14 66h2v10h-2zM19 67h2v5h-2zM54 71h3v7h-3zM66 65h3v11h-3zM64 76h3v4h-3z"/>
+    <path fill="#b7a8e3" d="M12 66h3v2h-3zM14 71h3v2h-3zM18 67h4v2h-4zM56 71h3v2h-3zM65 67h4v2h-4zM64 74h3v3h-3z"/>
+    <use href="#shard" transform="translate(18 82) scale(.76)"/>
+    <use href="#shard" transform="translate(61 86) scale(.6)"/>
+    <use href="#shard" transform="translate(73 75) scale(.48)"/>
+  </g>
+  <path fill="#443b63" d="M13 59l26-10 30 10-26 12z"/>
+  <path fill="#66598d" d="M19 59l21-8 23 8-21 9z"/>
+  <path fill="#776bb2" d="M22 60l19-6 17 6-16 6z"/>
+  <path fill="#ac9ddc" d="M24 59l16-6 18 6-16 6z"/>
+  <path fill="#554a81" d="M27 59l13-5 14 5-12 5z"/>
+  <path fill="#a797d5" d="M35 59l6-2 6 2-6 2z"/>
+  <ellipse cx="41" cy="60" rx="22" ry="8" fill="url(#light)"/>
+  <circle cx="45" cy="38" r="33" fill="url(#light)" opacity=".52"/>
+  <g class="dragon">
+    <g transform="translate(1.6 8.8) scale(1.06)">
+      <polygon points="33,27 26,21 24,13 30,9 34,16 37,14 44,24" fill="#493762"/>
+      <polygon points="30,13 34,19 37,18 41,24 34,24 29,21" fill="#80649e"/>
+      <polygon points="43,31 51,36 57,36 57,32 62,32 62,27 67,28 67,34 64,34 64,39 53,41 43,36" fill="#5d4176"/>
+      <polygon points="62,28 62,22 68,24 67,30 64,32" fill="#a27bbf"/>
+      <polygon points="20,26 27,26 31,29 40,27 49,31 45,39 32,42 24,38 20,33" fill="#705187"/>
+      <polygon points="24,33 33,36 43,33 47,36 45,40 32,43 25,39" fill="#493458"/>
+      <polygon points="28,37 32,38 32,45 25,45 25,42 28,42" fill="#624876"/>
+      <polygon points="39,37 43,37 43,43 38,44 36,42 39,41" fill="#806092"/>
+      <polygon points="31,31 36,23 35,16 42,9 53,7 51,13 60,14 55,19 61,23 54,25 53,29 43,28 38,34" fill="#675185"/>
+      <polygon points="39,20 42,13 49,11 47,16 54,16 48,21 55,23 47,24 43,27 36,31" fill="#b292d1"/>
+      <polygon points="42,18 49,16 46,20 50,22 43,23 39,29" fill="#d3b2e8"/>
+      <polygon points="12,28 12,23 16,23 16,20 24,20 28,24 28,32 22,34 12,32 8,31 8,28" fill="#9675ad"/>
+      <polygon points="8,28 16,28 20,30 27,29 28,33 22,35 12,33 8,32" fill="#5d466f"/>
+      <polygon points="17,22 14,18 14,14 18,16 21,21" fill="#c69d7b"/>
+      <polygon points="23,21 23,16 27,13 28,16 26,22" fill="#ecc08a"/>
+      <rect x="16" y="25" width="2" height="2" fill="#ffd48d"/>
+      <path fill="#b491c9" d="M9 28h6v1H9zM13 23h3v1h-3zM49 37l6 1v1l-6-1z"/>
+      <path fill="#fff0b8" d="M16 25h2v1h-2zM23 17l4-4 1 2-5 3z"/>
+      <path fill="#e9c9ff" d="M42 9l10-2-1 2-8 1-7 7zM51 14l8 0-2 2-7-1zM62 23l6 1-1 2-5-1z"/>
+    </g>
+    <g class="twinkle" color="#ffd37a">
+      <use href="#spark" transform="translate(6 40) scale(.82)"/>
+      <path fill="#efa868" d="M2 35h1v1H2zM10 43h1v1H10z"/>
+    </g>
+  </g>
+  <g>
+    <use href="#amethyst" transform="translate(17 60) rotate(-12) scale(.72)"/>
+    <use href="#aqua" transform="translate(11 61) rotate(-24) scale(.55)"/>
+    <use href="#aqua" transform="translate(23 62) rotate(17) scale(.79)"/>
+    <use href="#amethyst" transform="translate(18 64) scale(.42)"/>
+    <use href="#amethyst" transform="translate(65 59) rotate(8) scale(.78)"/>
+    <use href="#aqua" transform="translate(70 61) rotate(19) scale(.6)"/>
+    <use href="#amethyst" transform="translate(59 62) rotate(-18) scale(.56)"/>
+    <use href="#aqua" transform="translate(64 64) scale(.53)"/>
+    <use href="#aqua" transform="translate(34 69) rotate(-16) scale(.42)"/>
+    <use href="#amethyst" transform="translate(39 70) rotate(15) scale(.35)"/>
+  </g>
+  <g class="twinkle late" color="#c8e9ff">
+    <use href="#spark" transform="translate(24 50) scale(.59)"/>
+    <use href="#spark" transform="translate(70 49) scale(.65)"/>
+    <use href="#spark" transform="translate(56 65) scale(.68)"/>
+    <use href="#spark" transform="translate(9 74) scale(.55)"/>
+    <use href="#spark" transform="translate(74 71) scale(.46)"/>
+  </g>
+  <path fill="#e2aad5" d="M27 63h2v2h-2zM31 66h2v1h-2zM46 69h3v1h-3zM58 64h2v1h-2z"/>
 </svg>

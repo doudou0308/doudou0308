@@ -1,33 +1,132 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="144" height="112" viewBox="0 0 144 112">
-<title>Pixel lantern on a mossy stone platform</title>
-<g transform="scale(2)"><defs><radialGradient id="glow-0" gradientUnits="userSpaceOnUse" cx="35" cy="25" fr="1" r="19"><stop offset="0" stop-color="#dca453" stop-opacity="0.34901960784313724"/><stop offset="1" stop-color="black" stop-opacity="0"/></radialGradient></defs>
-<rect x="16" y="6" width="38" height="38" fill="url(#glow-0)"/>
-<polygon points="35,34 53,41 35,48 17,41" fill="#627360"/>
-<polygon points="17,41 35,48 35,52 17,45" fill="#3c504a"/>
-<polygon points="35,48 53,41 53,45 35,52" fill="#34434a"/>
-<polygon points="35,33 48,38 35,43 22,38" fill="#758667"/>
-<polygon points="22,38 35,43 35,47 22,42" fill="#526d53"/>
-<polygon points="35,43 48,38 48,42 35,47" fill="#435b52"/>
-<polygon points="35,28 43,32 35,36 27,32" fill="#806d59"/>
-<polygon points="27,32 35,36 35,40 27,36" fill="#5e5149"/>
-<polygon points="35,36 43,32 43,36 35,40" fill="#493e39"/>
-<polygon points="35,19 41,22 35,25 29,22" fill="#f8d28a"/>
-<polygon points="29,22 35,25 35,35 29,32" fill="#e5a75e"/>
-<polygon points="35,25 41,22 41,32 35,35" fill="#9d633f"/>
-<polygon points="35,15 43,19 35,23 27,19" fill="#ad8a60"/>
-<polygon points="27,19 35,23 35,26 27,22" fill="#715843"/>
-<polygon points="35,23 43,19 43,22 35,26" fill="#594337"/>
-<polygon points="35,12 38,14 35,16 32,14" fill="#c7a36e"/>
-<polygon points="32,14 35,16 35,19 32,17" fill="#896745"/>
-<polygon points="35,16 38,14 38,17 35,19" fill="#674b37"/>
-<polygon points="48,34 51,36 48,38 45,36" fill="#9fdbc2"/>
-<polygon points="45,36 48,38 48,44 45,42" fill="#66ac98"/>
-<polygon points="48,38 51,36 51,42 48,44" fill="#4d7c7a"/>
-<polygon points="52,38 54,39 52,40 50,39" fill="#b6e3ce"/>
-<polygon points="50,39 52,40 52,43 50,42" fill="#6da692"/>
-<polygon points="52,40 54,39 54,42 52,43" fill="#496c6c"/>
-<rect x="32" y="25" width="2" height="4" fill="#fff0ad"/>
-<rect x="20" y="18" width="2" height="2" fill="#eab9789c"/>
-<rect x="50" y="16" width="1" height="1" fill="#eab9789c"/>
-<rect x="57" y="31" width="1" height="1" fill="#90bda889"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="192" viewBox="0 0 84 96" role="img" aria-labelledby="title desc">
+  <title id="title">New Year lantern island</title>
+  <desc id="desc">Golden fireworks sparkle over a stone lantern, red festival lights and evergreens on a floating island.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .twinkle { animation: sparkle 3.6s ease-in-out infinite alternate; }
+      .late { animation-delay: -2.7s; }
+      @keyframes sparkle { from { opacity: .38; } to { opacity: 1; } }
+      .firework { animation: blossom 6.5s steps(8) infinite; }
+      @keyframes blossom {
+        0%, 100% { opacity: 0; transform: scale(.25); }
+        12%, 45% { opacity: 1; transform: scale(1); }
+        76%, 99% { opacity: 0; transform: scale(1.15) translateY(2px); }
+      }
+    }
+  </style>
+  <defs>
+    <radialGradient id="light">
+      <stop stop-color="#ffcf67" stop-opacity=".62"/>
+      <stop offset=".45" stop-color="#f89c44" stop-opacity=".21"/>
+      <stop offset="1" stop-color="#ff813d" stop-opacity="0"/>
+    </radialGradient>
+    <g id="spark" shape-rendering="crispEdges">
+      <path fill="currentColor" d="M-1-4h2v3h2v2H1v3h-2V1h-2v-2h2z"/>
+      <path fill="#ffefbf" d="M-1-1h2v2h-2z"/>
+    </g>
+    <g id="shard">
+      <path fill="#4b485a" d="M-3 0 0-1.5 3 0 0 1.5Z"/>
+      <path fill="#39374b" d="M-3 0 0 1.5V5l-3-2z"/>
+      <path fill="#242835" d="M3 0 0 1.5V5l3-2z"/>
+    </g>
+    <g id="pine">
+      <path fill="#695344" d="M-1.5 0v-9h3v9z"/>
+      <path fill="#254340" d="M0-28 5-18H3l5 7H5l6 7-11 4-11-4 6-7h-3l5-7h-2z"/>
+      <path fill="#416456" d="M0-28v8l-5 2zM0-19v6l-8 2 5-7zM0-12v8l-11 0 6-7z"/>
+      <path fill="#5a8770" d="M0-28l4 7-4 2-5 1zM-2-18l6-2 2 5-6 3-7 1zM-5-11l5-2 6 4-7 3-8 1z"/>
+      <path fill="#98b589" d="M0-28l1 5-4 2zM-3-18l3-1v2l-5 2zM-5-11l4-1-1 2-5 2z"/>
+    </g>
+    <g id="festival-lamp" shape-rendering="crispEdges">
+      <circle fill="url(#light)" r="10"/>
+      <path fill="#b37647" d="M-1-9h2v6h-2zM-1 4h2v5h-2z"/>
+      <path fill="#ac4342" d="M-3-4h6v1h1v6H3v1h-6V3h-1v-6h1z"/>
+      <path fill="#ee6a45" d="M-3-3h6v5h-6z"/>
+      <path fill="#ffd476" d="M-2-5h4v1h-4zM-1-3h2v5h-2zM-2 3h4v1h-4zM-1 7h2v2h-2z"/>
+    </g>
+    <g id="burst" shape-rendering="crispEdges">
+      <path fill="currentColor" d="M-1-11h2v5h-2zM-1 6h2v5h-2zM-11-1h5v2h-5zM6-1h5v2H6zM-8-8h2v2h-2zM-6-6h2v2h-2zM6-8h2v2H6zM4-6h2v2H4zM4 4h2v2H4zM6 6h2v2H6zM-6 4h2v2h-2zM-8 6h2v2h-2z"/>
+      <path fill="#ffdc93" d="M-1-3h2v2h2v2H1v2h-2V1h-2v-2h2zM-5-13h1v2h-1zM12-5h2v1h-2zM-13 4h2v1h-2zM5 11h1v2H5z"/>
+    </g>
+  </defs>
+  <g transform="translate(19 18)" color="#ee965b">
+    <g class="firework" style="animation-delay:-1.2s"><use href="#burst"/></g>
+  </g>
+  <g transform="translate(63 15) scale(.68)" color="#e0b07c">
+    <g class="firework" style="animation-delay:-4.45s"><use href="#burst"/></g>
+  </g>
+  <g color="#f1bc69" class="twinkle">
+    <use href="#spark" transform="translate(41 10) scale(.72)"/>
+    <use href="#spark" transform="translate(74 35) scale(.63)"/>
+    <use href="#spark" transform="translate(6 46) scale(.5)"/>
+  </g>
+  <path fill="#deb976" d="M6 29h1v1H6zM31 8h1v1h-1zM54 23h1v2h-1zM75 19h1v1h-1zM35 15h1v1h-1zM7 73h1v1H7zM53 90h1v1h-1z"/>
+  <g id="island">
+    <path fill="#292939" d="M6 60h72v8l-8 4v5l-9 4v-3l-5 2v6l-9 5-5-2-7 3-9-5v-6l-10-5v-4L6 67z"/>
+    <path fill="#484151" d="M6 62l11 4v8l-11-6zM17 67l10 4v10l-10-5zM27 72l9 4v15l-9-4zM37 76l10 4v9l-10-4zM49 77l7-3v9l-7 4z"/>
+    <path fill="#605160" d="M9 65l8 3v4l-8-4zM18 68l8 3v5l-8-3zM28 76l7 3v5l-7-3z"/>
+    <path fill="#353348" d="M36 76l6 2v11l-6 3zM57 74l6-3v6l-6 3zM69 67l8-4v5l-8 4z"/>
+    <path fill="#202533" d="M42 77l8-4v12l-8 4zM62 70l7-3v10l-7 4zM17 76l9 4v3l-9-4z"/>
+    <path fill="#475c50" d="M6 60l36 15v5L6 65z"/>
+    <path fill="#30483f" d="M78 60 42 75v5l36-15z"/>
+    <path fill="#739161" d="M6 60 42 45 78 60 42 75z"/>
+    <path fill="#526d55" d="M6 60 42 45 78 60 59 68 44 62 28 67 17 62 13 63z"/>
+    <path fill="#a2ad6a" d="M16 64l8-3 10 4-8 3zM29 70l6-3 7 3-6 3zM53 69l7-3 5 1-8 4z"/>
+    <path fill="#72905d" d="M11 63l5 2v7l-5-2zM21 66l4 2v4l-4-2zM29 70l4 2v5l-4-2zM56 70l6-3v5l-6 3z"/>
+    <path fill="#49785a" d="M14 66h2v10h-2zM19 67h2v5h-2zM54 71h3v7h-3zM66 65h3v11h-3zM64 76h3v4h-3z"/>
+    <path fill="#89ae6a" d="M12 66h3v2h-3zM14 71h3v2h-3zM18 67h4v2h-4zM56 71h3v2h-3zM65 67h4v2h-4zM64 74h3v3h-3z"/>
+    <use href="#shard" transform="translate(18 82) scale(.76)"/>
+    <use href="#shard" transform="translate(61 86) scale(.6)"/>
+    <use href="#shard" transform="translate(73 75) scale(.48)"/>
+  </g>
+  <use href="#pine" transform="translate(59 53) scale(1.08)"/>
+  <use href="#pine" transform="translate(68 58) scale(.81)"/>
+  <use href="#pine" transform="translate(17 58) scale(.94)"/>
+  <use href="#pine" transform="translate(25 53) scale(.66)"/>
+  <circle cx="42" cy="41" r="29" fill="url(#light)"/>
+  <g transform="translate(-3.5 4) scale(1.3)">
+    <polygon points="35,34 53,41 35,48 17,41" fill="#627360"/>
+    <polygon points="17,41 35,48 35,52 17,45" fill="#3c504a"/>
+    <polygon points="35,48 53,41 53,45 35,52" fill="#34434a"/>
+    <polygon points="35,33 48,38 35,43 22,38" fill="#758667"/>
+    <polygon points="22,38 35,43 35,47 22,42" fill="#526d53"/>
+    <polygon points="35,43 48,38 48,42 35,47" fill="#435b52"/>
+    <polygon points="35,28 43,32 35,36 27,32" fill="#806d59"/>
+    <polygon points="27,32 35,36 35,40 27,36" fill="#5e5149"/>
+    <polygon points="35,36 43,32 43,36 35,40" fill="#493e39"/>
+    <polygon points="35,19 41,22 35,25 29,22" fill="#f8d28a"/>
+    <polygon points="29,22 35,25 35,35 29,32" fill="#e5a75e"/>
+    <polygon points="35,25 41,22 41,32 35,35" fill="#9d633f"/>
+    <polygon points="35,15 43,19 35,23 27,19" fill="#ad8a60"/>
+    <polygon points="27,19 35,23 35,26 27,22" fill="#715843"/>
+    <polygon points="35,23 43,19 43,22 35,26" fill="#594337"/>
+    <polygon points="35,12 38,14 35,16 32,14" fill="#c7a36e"/>
+    <polygon points="32,14 35,16 35,19 32,17" fill="#896745"/>
+    <polygon points="35,16 38,14 38,17 35,19" fill="#674b37"/>
+    <polygon points="48,34 51,36 48,38 45,36" fill="#9fdbc2"/>
+    <polygon points="45,36 48,38 48,44 45,42" fill="#66ac98"/>
+    <polygon points="48,38 51,36 51,42 48,44" fill="#4d7c7a"/>
+    <polygon points="52,38 54,39 52,40 50,39" fill="#b6e3ce"/>
+    <polygon points="50,39 52,40 52,43 50,42" fill="#6da692"/>
+    <polygon points="52,40 54,39 54,42 52,43" fill="#496c6c"/>
+    <rect x="32" y="25" width="2" height="4" fill="#fff0ad"/>
+    <path fill="#ffe299" d="M29 24l6 3v7l-6-3z"/>
+    <path fill="#f4ad56" d="M35 27l6-3v7l-6 3z"/>
+    <path fill="#fff6c9" d="M30 25l4 2v5l-4-2z"/>
+    <path fill="#795039" d="M31 24l1 .5v8l-1-.5zM38 25l1-.5v8l-1 .5zM29 27l6 3 6-3v1l-6 3-6-3z"/>
+    <path fill="#a44c37" d="M24 18l11 4 11-4-2 4-9 4-9-4z"/>
+    <path fill="#efac58" d="M24 18l11 4 11-4-1 1.7L35 24l-10-4z"/>
+    <path fill="#eed49a" d="M32 14l3-2 3 2-3 1.5z"/>
+  </g>
+  <g class="twinkle late"><circle cx="42" cy="41" r="21" fill="url(#light)"/></g>
+  <use href="#festival-lamp" transform="translate(29 39) scale(.88)"/>
+  <use href="#festival-lamp" transform="translate(55 39) scale(.88)"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#92ac6d" d="M12 61v-4h2v2h3v2zM23 60v-5h2v3h2v2zM65 64v-5h2v3h3v2zM33 69v-3h2v2h3v2z"/>
+    <path fill="#e47651" d="M14 56h3v2h-3zM20 60h2v2h-2zM65 57h3v2h-3zM31 65h3v2h-3z"/>
+    <path fill="#ffcf79" d="M18 54h2v2h-2zM26 56h2v2h-2zM70 59h2v2h-2zM36 66h2v2h-2z"/>
+  </g>
+  <g class="twinkle" color="#f6cd7b">
+    <use href="#spark" transform="translate(9 69) scale(.54)"/>
+    <use href="#spark" transform="translate(68 79) scale(.6)"/>
+  </g>
 </svg>
